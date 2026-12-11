@@ -3,7 +3,7 @@
 import Link from "next/link";
 import {
   Building2,
-  Github,
+  Code2,
   Plane,
   ShieldCheck,
   Terminal,
@@ -20,7 +20,7 @@ import {
 const ICONS = {
   terminal: Terminal,
   shield: ShieldCheck,
-  github: Github,
+  github: Code2,
   building: Building2,
 } as const;
 
