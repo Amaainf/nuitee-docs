@@ -24,7 +24,7 @@
 
 import { randomUUID } from "node:crypto";
 import { prisma } from "@/lib/prisma";
-import { NuiteeApiError } from "@/lib/AlyaTrip/client";
+import { NuiteeApiError } from "@/lib/nuitee/client";
 import type { Product } from "@/generated/prisma/enums";
 
 export interface CheckoutContext {
