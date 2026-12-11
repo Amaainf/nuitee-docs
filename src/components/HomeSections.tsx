@@ -329,7 +329,7 @@ export default function HomeSections() {
                 icon: GitBranch,
                 title: "GitHub",
                 desc: "SDKs, examples and the MCP server.",
-                href: "https://github.com/AlyaTrip API-travel",
+                href: "https://github.com/Amaainf/nuitee-docs",
                 external: true,
               },
               {
