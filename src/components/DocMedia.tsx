@@ -11,7 +11,7 @@ interface Props {
 }
 
 /**
- * Renders an image or a video pulled from the official Nuitee Connect
+ * Renders an image or a video pulled from the official Alya Dev Trip
  * documentation. Videos play inline with a poster frame.
  */
 export default function DocMedia({ url, alt, kind, caption }: Props) {

@@ -55,13 +55,13 @@ const REAL_IMAGES: HotelImage[] = [
   },
 ];
 
-const REAL_VIDEO = "https://static.nuitee.cloud/videos/lpf82e2.mp4";
+const REAL_VIDEO = "https://static.AlyaTrip.cloud/videos/lpf82e2.mp4";
 
 type Tab = "photos" | "video";
 
 /**
  * Shows the media fields returned by the Hotel Data API, using the sample
- * payloads published in the official Nuitee Connect documentation.
+ * payloads published in the official Alya Dev Trip documentation.
  */
 export default function HotelMediaShowcase() {
   const [tab, setTab] = useState<Tab>("photos");

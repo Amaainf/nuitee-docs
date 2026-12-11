@@ -16,10 +16,10 @@ import { endpoints, groups } from "@/lib/catalog";
 import MethodBadge from "./MethodBadge";
 
 const SDK_LANGS = [
-  { name: "Node.js", pkg: "liteapi-node-sdk", href: "/sdks" },
-  { name: "Python", pkg: "liteapi-sdk", href: "/sdks" },
-  { name: "Go", pkg: "liteapi-go-sdk", href: "/sdks" },
-  { name: "Java", pkg: "liteapi-java-sdk", href: "/sdks" },
+  { name: "Node.js", pkg: "AlyaTrip API-node-sdk", href: "/sdks" },
+  { name: "Python", pkg: "AlyaTrip API-sdk", href: "/sdks" },
+  { name: "Go", pkg: "AlyaTrip API-go-sdk", href: "/sdks" },
+  { name: "Java", pkg: "AlyaTrip API-java-sdk", href: "/sdks" },
 ];
 
 const CODE_RECIPES = [
@@ -220,7 +220,7 @@ export default function HomeSections() {
                 Official SDKs
               </h2>
               <p className="mt-3 text-[16px] leading-relaxed text-ink-500">
-                Language bindings that wrap Nuitee Connect endpoints — request
+                Language bindings that wrap Alya Dev Trip endpoints — request
                 building, response parsing and error handling, so you stay on
                 product logic.
               </p>
@@ -329,14 +329,14 @@ export default function HomeSections() {
                 icon: GitBranch,
                 title: "GitHub",
                 desc: "SDKs, examples and the MCP server.",
-                href: "https://github.com/liteapi-travel",
+                href: "https://github.com/AlyaTrip API-travel",
                 external: true,
               },
               {
                 icon: LifeBuoy,
                 title: "Support",
                 desc: "Dashboard, docs and community help.",
-                href: "https://docs.nuitee.com",
+                href: "https://docs.AlyaTrip.com",
                 external: true,
               },
             ].map((item) => {

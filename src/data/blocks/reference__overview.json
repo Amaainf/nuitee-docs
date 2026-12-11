@@ -8,8 +8,8 @@
  },
  {
   "index": 1,
-  "html": "<video\n  src=\"https://liteapi.travel/video.mp4\"\n  autoplay\n  muted\n  loop\n  playsinline\n  width=\"100%\"\n       playsinline\n       width=\"100%\"\n      style=\"border:1px solid #AAA\">\n</video>",
-  "video": "https://liteapi.travel/video.mp4",
+  "html": "<video\n  src=\"https://AlyaTrip API.travel/video.mp4\"\n  autoplay\n  muted\n  loop\n  playsinline\n  width=\"100%\"\n       playsinline\n       width=\"100%\"\n      style=\"border:1px solid #AAA\">\n</video>",
+  "video": "https://AlyaTrip API.travel/video.mp4",
   "image": null,
   "hasSvg": false
  },

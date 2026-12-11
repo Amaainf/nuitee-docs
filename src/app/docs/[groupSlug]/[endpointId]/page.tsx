@@ -20,7 +20,7 @@ export async function generateMetadata({
     title: endpoint.name,
     description:
       endpoint.description ||
-      `${endpoint.method} ${endpoint.path} — Nuitee Connect API reference.`,
+      `${endpoint.method} ${endpoint.path} — Alya Dev Trip API reference.`,
   };
 }
 

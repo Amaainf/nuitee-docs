@@ -13,7 +13,7 @@ import HighlightedCode from "@/components/HighlightedCode";
 export const metadata: Metadata = {
   title: "SDKs",
   description:
-    "Official Nuitee Connect SDKs for Node.js, Python, Go and Java — plus examples, the MCP server and the coding agent skill.",
+    "Official Alya Dev Trip SDKs for Node.js, Python, Go and Java — plus examples, the MCP server and the coding agent skill.",
 };
 
 interface Sdk {
@@ -29,26 +29,26 @@ const SDKS: Sdk[] = [
   {
     name: "Node.js",
     lang: "JavaScript",
-    install: "npm install liteapi-node-sdk",
-    repo: "https://github.com/liteapi-travel/nodejs-sdk",
-    packageName: "liteapi-node-sdk",
+    install: "npm install AlyaTrip API-node-sdk",
+    repo: "https://github.com/AlyaTrip API-travel/nodejs-sdk",
+    packageName: "AlyaTrip API-node-sdk",
     blurb:
       "Official Node.js bindings with full coverage of the static data, booking flow, vouchers, loyalty and analytics endpoints.",
   },
   {
     name: "Python",
     lang: "Python",
-    install: "pip install liteapi-sdk",
-    repo: "https://github.com/liteapi-travel/python-sdk",
-    packageName: "liteapi-sdk",
+    install: "pip install AlyaTrip API-sdk",
+    repo: "https://github.com/AlyaTrip API-travel/python-sdk",
+    packageName: "AlyaTrip API-sdk",
     blurb:
       "Python SDK covering the search, prebook and book flow, plus static hotel data, vouchers, loyalty and analytics helpers.",
   },
   {
     name: "Go",
     lang: "Go",
-    install: "go get github.com/liteapi-travel/go-sdk",
-    repo: "https://github.com/liteapi-travel/go-sdk",
+    install: "go get github.com/AlyaTrip API-travel/go-sdk",
+    repo: "https://github.com/AlyaTrip API-travel/go-sdk",
     packageName: "go-sdk",
     blurb:
       "Go SDK for static data, availability search, the prebook and book flow, and booking management.",
@@ -56,19 +56,19 @@ const SDKS: Sdk[] = [
   {
     name: "Java",
     lang: "Java",
-    install: "implementation 'com.liteapi:liteapi-java-sdk'",
-    repo: "https://github.com/liteapi-travel/java-sdk",
-    packageName: "liteapi-java-sdk",
+    install: "implementation 'com.AlyaTrip API:AlyaTrip API-java-sdk'",
+    repo: "https://github.com/AlyaTrip API-travel/java-sdk",
+    packageName: "AlyaTrip API-java-sdk",
     blurb:
       "Java SDK available through Gradle and Maven, with the same static data, search and booking management surface.",
   },
 ];
 
-const NODE_SAMPLE = `const liteApi = require('liteapi-node-sdk')(YOUR_API_KEY);
+const NODE_SAMPLE = `const AlyaTrip API = require('AlyaTrip API-node-sdk')(YOUR_API_KEY);
 
 async function fetchRates() {
   try {
-    const result = await liteApi.getFullRates({
+    const result = await AlyaTrip API.getFullRates({
       checkin: "2024-12-15",
       checkout: "2024-12-18",
       currency: "USD",
@@ -85,9 +85,9 @@ async function fetchRates() {
 
 fetchRates();`;
 
-const PYTHON_SAMPLE = `from liteapi import LiteApi
+const PYTHON_SAMPLE = `from AlyaTrip API import AlyaTrip API
 
-api = LiteApi("your_api_key")
+api = AlyaTrip API("your_api_key")
 
 response = api.get_full_rates({
     "hotelIds": ["lp3803c", "lp1f982"],
@@ -104,25 +104,25 @@ const EXTRAS = [
     icon: Terminal,
     title: "Node.js examples",
     desc: "Runnable example apps for the booking flow.",
-    href: "https://github.com/liteapi-travel/build-website-example",
+    href: "https://github.com/AlyaTrip API-travel/build-website-example",
   },
   {
     icon: Code2,
     title: "Python examples",
     desc: "End-to-end scenarios in Python.",
-    href: "https://github.com/liteapi-travel/python-sdk-examples",
+    href: "https://github.com/AlyaTrip API-travel/python-sdk-examples",
   },
   {
     icon: Package,
     title: "Go examples",
     desc: "Go sample projects and usage patterns.",
-    href: "https://github.com/liteapi-travel/go-sdk-examples",
+    href: "https://github.com/AlyaTrip API-travel/go-sdk-examples",
   },
   {
     icon: Code2,
     title: "MCP server",
     desc: "Model Context Protocol server for AI agents.",
-    href: "https://github.com/liteapi-travel/mcp-server",
+    href: "https://github.com/AlyaTrip API-travel/mcp-server",
   },
 ];
 

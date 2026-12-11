@@ -92,7 +92,7 @@ export default async function DocPage({ params }: PageProps<"/doc/[slug]">) {
                 Source
               </h3>
               <p className="mt-1.5 text-[13px] leading-relaxed text-ink-500">
-                This page mirrors the official Nuitee Connect documentation.
+                This page mirrors the official Alya Dev Trip documentation.
               </p>
               <a
                 href={page.url}
@@ -100,7 +100,7 @@ export default async function DocPage({ params }: PageProps<"/doc/[slug]">) {
                 rel="noreferrer"
                 className="mt-3 inline-flex items-center gap-1.5 text-[12.5px] font-medium text-nc-700 hover:underline"
               >
-                View on docs.nuitee.com
+                View on docs.AlyaTrip.com
                 <ExternalLink className="h-3.5 w-3.5" />
               </a>
             </div>

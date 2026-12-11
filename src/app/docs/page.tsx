@@ -9,10 +9,10 @@ import HighlightedCode from "@/components/HighlightedCode";
 export const metadata: Metadata = {
   title: "API Reference",
   description:
-    "Full Nuitee Connect API reference — search, booking, hotel data, flights, experiences, vouchers, loyalty, analytics and more.",
+    "Full Alya Dev Trip API reference — search, booking, hotel data, flights, experiences, vouchers, loyalty, analytics and more.",
 };
 
-const AUTH_CURL = `curl -X GET "https://api.liteapi.travel/v3.0/data/hotels?countryCode=IT&cityName=Rome" \\
+const AUTH_CURL = `curl -X GET "https://api.AlyaTrip API.travel/v3.0/data/hotels?countryCode=IT&cityName=Rome" \\
   -H "X-API-Key: YOUR_API_KEY"`;
 
 export default function DocsOverview() {
@@ -26,13 +26,13 @@ export default function DocsOverview() {
         <header className="border-b border-ink-200 pb-8">
           <span className="inline-flex items-center gap-2 rounded-full border border-nc-200 bg-nc-50 px-3 py-1 text-[11.5px] font-medium text-nc-700">
             <span className="h-1.5 w-1.5 rounded-full bg-nc-500" />
-            Nuitee Connect v3
+            Alya Dev Trip v3
           </span>
           <h1 className="mt-4 text-[36px] leading-tight font-bold tracking-tight text-ink-950">
             API Reference
           </h1>
           <p className="mt-3 max-w-2xl text-[16px] leading-relaxed text-ink-500">
-            Every Nuitee Connect endpoint, generated from the official OpenAPI
+            Every Alya Dev Trip endpoint, generated from the official OpenAPI
             3.0 specifications. Open any page to fill in the parameters and
             send a live request straight from your browser.
           </p>
@@ -128,7 +128,7 @@ export default function DocsOverview() {
             <code className="rounded bg-ink-100 px-1.5 py-0.5 font-mono text-[12.5px] text-nc-800">
               X-API-Key
             </code>{" "}
-            header. Keys are found in the Nuitee Connect dashboard. Sandbox keys
+            header. Keys are found in the Alya Dev Trip dashboard. Sandbox keys
             start with{" "}
             <code className="rounded bg-ink-100 px-1.5 py-0.5 font-mono text-[12.5px] text-ink-700">
               sand_

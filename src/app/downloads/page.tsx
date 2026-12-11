@@ -12,16 +12,16 @@ import HighlightedCode from "@/components/HighlightedCode";
 export const metadata: Metadata = {
   title: "Download",
   description:
-    "Download the Nuitee Connect Postman collection and the OpenAPI 3.0 specifications for every API group.",
+    "Download the Alya Dev Trip Postman collection and the OpenAPI 3.0 specifications for every API group.",
 };
 
-const POSTMAN_URL = "/specs/nuitee-connect-v3.postman_collection.json";
+const POSTMAN_URL = "/specs/AlyaTrip-connect-v3.postman_collection.json";
 
 const POSTMAN_STEPS = [
   {
     n: "01",
     title: "Download the collection",
-    body: "Grab the Postman collection for Nuitee Connect v3 — every endpoint, grouped by API and ready to run.",
+    body: "Grab the Postman collection for Alya Dev Trip v3 — every endpoint, grouped by API and ready to run.",
   },
   {
     n: "02",
@@ -36,13 +36,13 @@ const POSTMAN_STEPS = [
   {
     n: "04",
     title: "Send a request",
-    body: "Pick any request, hit Send, and inspect the live response from api.liteapi.travel.",
+    body: "Pick any request, hit Send, and inspect the live response from api.AlyaTrip API.travel.",
   },
 ];
 
 const POSTMAN_ENV = `{
-  "id": "nuitee-connect-sandbox",
-  "name": "Nuitee Connect — Sandbox",
+  "id": "AlyaTrip-connect-sandbox",
+  "name": "Alya Dev Trip — Sandbox",
   "values": [
     {
       "key": "apiKey",
@@ -57,7 +57,7 @@ const GENERATE_CLIENT = `# Generate a typed TypeScript client from the Search AP
 npx @openapitools/openapi-generator-cli generate \\
   -i http://localhost:3000/specs/api-search.json \\
   -g typescript-fetch \\
-  -o ./src/generated/nuitee`;
+  -o ./src/generated/AlyaTrip`;
 
 export default function DownloadsPage() {
   return (
@@ -71,7 +71,7 @@ export default function DownloadsPage() {
           Download and start making calls
         </h1>
         <p className="mt-3 text-[16px] leading-relaxed text-ink-500">
-          Everything you need to query Nuitee Connect from your local machine:
+          Everything you need to query Alya Dev Trip from your local machine:
           a ready-to-use Postman collection and the OpenAPI 3.0 specifications
           for every API group.
         </p>
@@ -90,13 +90,13 @@ export default function DownloadsPage() {
             <p className="mt-2.5 text-[15px] leading-relaxed text-ink-500">
               Download a ready-to-use Postman collection to start making API
               calls from your local machine. It contains every endpoint in
-              Nuitee Connect v3, grouped by API.
+              Alya Dev Trip v3, grouped by API.
             </p>
 
             <div className="mt-5 flex flex-wrap gap-3">
               <a
                 href={POSTMAN_URL}
-                download="nuitee-connect-v3.postman_collection.json"
+                download="AlyaTrip-connect-v3.postman_collection.json"
                 className="inline-flex items-center gap-2 rounded-lg bg-nc-900 px-4 py-2.5 text-[13.5px] font-medium text-white transition hover:bg-nc-800"
               >
                 <Download className="h-4 w-4" />
@@ -113,7 +113,7 @@ export default function DownloadsPage() {
             </div>
 
             <p className="mt-4 font-mono text-[11.5px] text-ink-400">
-              nuitee-connect-v3.postman_collection.json · v2.1.0 schema
+              AlyaTrip-connect-v3.postman_collection.json · v2.1.0 schema
             </p>
 
             <ol className="mt-7 flex flex-col gap-4">

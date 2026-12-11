@@ -179,7 +179,7 @@ export default function EndpointDetail({ endpoint, baseUrl, prev, next }: Props)
               Download spec
             </a>
             <a
-              href="https://docs.nuitee.com"
+              href="https://docs.AlyaTrip.com"
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-[12.5px] font-medium text-nc-700 transition hover:underline"

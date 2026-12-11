@@ -11,16 +11,16 @@ export const metadata: Metadata = {
     "Retrieve hotel details like photos, amenities, ratings, and room information to enrich your search results.",
 };
 
-const HOTELS_LIST = `curl -X GET "https://api.liteapi.travel/v3.0/data/hotels?countryCode=IT&cityName=Rome&limit=20" \\
+const HOTELS_LIST = `curl -X GET "https://api.AlyaTrip API.travel/v3.0/data/hotels?countryCode=IT&cityName=Rome&limit=20" \\
   -H "X-API-Key: YOUR_API_KEY"`;
 
-const HOTEL_DETAIL = `curl -X GET "https://api.liteapi.travel/v3.0/data/hotel?hotelId=lp3803c&language=en" \\
+const HOTEL_DETAIL = `curl -X GET "https://api.AlyaTrip API.travel/v3.0/data/hotel?hotelId=lp3803c&language=en" \\
   -H "X-API-Key: YOUR_API_KEY"`;
 
-const HOTEL_REVIEWS = `curl -X GET "https://api.liteapi.travel/v3.0/data/reviews?hotelId=lp3803c&limit=10" \\
+const HOTEL_REVIEWS = `curl -X GET "https://api.AlyaTrip API.travel/v3.0/data/reviews?hotelId=lp3803c&limit=10" \\
   -H "X-API-Key: YOUR_API_KEY"`;
 
-const FACILITIES = `curl -X GET "https://api.liteapi.travel/v3.0/data/facilities?language=en" \\
+const FACILITIES = `curl -X GET "https://api.AlyaTrip API.travel/v3.0/data/facilities?language=en" \\
   -H "X-API-Key: YOUR_API_KEY"`;
 
 const CARD_TSX = `interface HotelCard {

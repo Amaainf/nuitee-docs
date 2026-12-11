@@ -7,9 +7,9 @@
   "firstSlug": "docs__docs"
  },
  {
-  "id": "guides-build-with-nuitee-connect",
-  "label": "Guides: Build with Nuitee Connect",
-  "file": "guides-build-with-nuitee-connect.json",
+  "id": "guides-build-with-AlyaTrip-connect",
+  "label": "Guides: Build with Alya Dev Trip",
+  "file": "guides-build-with-AlyaTrip-connect.json",
   "count": 35,
   "firstSlug": "docs__booking-a-room"
  },

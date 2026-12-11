@@ -1,5 +1,5 @@
 {
- "baseUrl": "https://api.liteapi.travel/v3.0",
+ "baseUrl": "https://api.AlyaTrip API.travel/v3.0",
  "groups": [
   {
    "name": "Analytics",
@@ -8,7 +8,7 @@
    "desc": "Bookings, revenue, commission and market reporting.",
    "color": "orange",
    "spec": "api-analytics.json",
-   "specUrl": "https://docs.liteapi.travel/openapi/api-analytics.json",
+   "specUrl": "https://docs.AlyaTrip API.travel/openapi/api-analytics.json",
    "count": 9
   },
   {
@@ -18,7 +18,7 @@
    "desc": "Prebook, book, manage and cancel reservations.",
    "color": "indigo",
    "spec": "api-booking.json",
-   "specUrl": "https://docs.liteapi.travel/openapi/api-booking.json",
+   "specUrl": "https://docs.AlyaTrip API.travel/openapi/api-booking.json",
    "count": 9
   },
   {
@@ -28,7 +28,7 @@
    "desc": "Tours and activities: search, availability, booking and refunds.",
    "color": "rose",
    "spec": "api-experiences.json",
-   "specUrl": "https://docs.liteapi.travel/openapi/api-experiences.json",
+   "specUrl": "https://docs.AlyaTrip API.travel/openapi/api-experiences.json",
    "count": 10
   },
   {
@@ -38,7 +38,7 @@
    "desc": "Static hotel content, photos, amenities, ratings and reference data.",
    "color": "sky",
    "spec": "api-hotel-data.json",
-   "specUrl": "https://docs.liteapi.travel/openapi/api-hotel-data.json",
+   "specUrl": "https://docs.AlyaTrip API.travel/openapi/api-hotel-data.json",
    "count": 20
   },
   {
@@ -48,7 +48,7 @@
    "desc": "Loyalty program settings, points and guest profiles.",
    "color": "teal",
    "spec": "api-loyalty.json",
-   "specUrl": "https://docs.liteapi.travel/openapi/api-loyalty.json",
+   "specUrl": "https://docs.AlyaTrip API.travel/openapi/api-loyalty.json",
    "count": 7
   },
   {
@@ -58,7 +58,7 @@
    "desc": "Partner hotel and room mapping with reference catalogs.",
    "color": "lime",
    "spec": "api-mapping.json",
-   "specUrl": "https://docs.liteapi.travel/openapi/api-mapping.json",
+   "specUrl": "https://docs.AlyaTrip API.travel/openapi/api-mapping.json",
    "count": 11
   },
   {
@@ -68,7 +68,7 @@
    "desc": "Aggregated pricing intelligence by city and hotel.",
    "color": "fuchsia",
    "spec": "api-price-index.json",
-   "specUrl": "https://docs.liteapi.travel/openapi/api-price-index.json",
+   "specUrl": "https://docs.AlyaTrip API.travel/openapi/api-price-index.json",
    "count": 3
   },
   {
@@ -78,7 +78,7 @@
    "desc": "Live availability, rates and price lookups for hotels.",
    "color": "violet",
    "spec": "api-search.json",
-   "specUrl": "https://docs.liteapi.travel/openapi/api-search.json",
+   "specUrl": "https://docs.AlyaTrip API.travel/openapi/api-search.json",
    "count": 3
   },
   {
@@ -88,7 +88,7 @@
    "desc": "Create, track and redeem customer vouchers.",
    "color": "emerald",
    "spec": "api-vouchers.json",
-   "specUrl": "https://docs.liteapi.travel/openapi/api-vouchers.json",
+   "specUrl": "https://docs.AlyaTrip API.travel/openapi/api-vouchers.json",
    "count": 6
   },
   {
@@ -98,7 +98,7 @@
    "desc": "Flight search, verification, booking and servicing.",
    "color": "amber",
    "spec": "openapiflights.json",
-   "specUrl": "https://docs.liteapi.travel/openapi/openapiflights.json",
+   "specUrl": "https://docs.AlyaTrip API.travel/openapi/openapiflights.json",
    "count": 20
   }
  ],
@@ -154,7 +154,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/bookings/guest-nationality-report?from=YOUR_VALUE&to=YOUR_VALUE&sandbox=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/bookings/guest-nationality-report?from=YOUR_VALUE&to=YOUR_VALUE&sandbox=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -219,7 +219,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/bookings/hotels-sales-report?from=YOUR_VALUE&to=YOUR_VALUE&sandbox=YOUR_VALUE&limit=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/bookings/hotels-sales-report?from=YOUR_VALUE&to=YOUR_VALUE&sandbox=YOUR_VALUE&limit=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -275,7 +275,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/bookings/source-markets-report?from=YOUR_VALUE&to=YOUR_VALUE&sandbox=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/bookings/source-markets-report?from=YOUR_VALUE&to=YOUR_VALUE&sandbox=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -328,7 +328,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/analytics/hotels\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"from\": \"...\",\n  \"to\": \"...\"\n}'"
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/analytics/hotels\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"from\": \"...\",\n  \"to\": \"...\"\n}'"
     }
    ],
    "deprecated": false
@@ -381,7 +381,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/analytics/markets\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"from\": \"...\",\n  \"to\": \"...\"\n}'"
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/analytics/markets\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"from\": \"...\",\n  \"to\": \"...\"\n}'"
     }
    ],
    "deprecated": false
@@ -434,7 +434,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/analytics/report\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"from\": \"...\",\n  \"to\": \"...\"\n}'"
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/analytics/report\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"from\": \"...\",\n  \"to\": \"...\"\n}'"
     }
    ],
    "deprecated": false
@@ -487,7 +487,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/analytics/weekly\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"from\": \"...\",\n  \"to\": \"...\"\n}'"
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/analytics/weekly\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"from\": \"...\",\n  \"to\": \"...\"\n}'"
     }
    ],
    "deprecated": false
@@ -558,7 +558,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/bookings/search\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"query\": \"...\",\n  \"page\": 0,\n  \"rowsPerPage\": 0,\n  \"sand_box\": \"...\"\n}'"
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/bookings/search\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"query\": \"...\",\n  \"page\": 0,\n  \"rowsPerPage\": 0,\n  \"sand_box\": \"...\"\n}'"
     }
    ],
    "deprecated": false
@@ -620,7 +620,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/commissions/report\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"from\": \"...\",\n  \"to\": \"...\",\n  \"sandbox\": \"...\"\n}'"
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/commissions/report\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"from\": \"...\",\n  \"to\": \"...\",\n  \"sandbox\": \"...\"\n}'"
     }
    ],
    "deprecated": false
@@ -689,7 +689,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/bookings?clientReference=YOUR_VALUE&guestId=YOUR_VALUE&customTags=YOUR_VALUE&timeout=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/bookings?clientReference=YOUR_VALUE&guestId=YOUR_VALUE&customTags=YOUR_VALUE&timeout=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -817,7 +817,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/bookings/?startDate=YOUR_VALUE&endDate=YOUR_VALUE&bookingStartDate=YOUR_VALUE&bookingEndDate=YOUR_VALUE&status=YOUR_VALUE&paymentStatus=YOUR_VALUE&sandbox=YOUR_VALUE&customTags=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/bookings/?startDate=YOUR_VALUE&endDate=YOUR_VALUE&bookingStartDate=YOUR_VALUE&bookingEndDate=YOUR_VALUE&status=YOUR_VALUE&paymentStatus=YOUR_VALUE&sandbox=YOUR_VALUE&customTags=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -872,7 +872,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/bookings/{bookingId}?timeout=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/bookings/{bookingId}?timeout=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -927,7 +927,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/prebooks/{prebookId}?includeCreditBalance=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/prebooks/{prebookId}?includeCreditBalance=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -1035,7 +1035,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/bookings/{bookingId}/alternative-prebooks\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"occupancies\": [],\n  \"checkin\": \"2026-02-28\",\n  \"checkout\": \"2026-03-02\",\n  \"refundableRatesOnly\": false,\n  \"boardType\": \"RO\",\n  \"maxPrebooks\": 5\n}'"
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/bookings/{bookingId}/alternative-prebooks\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"occupancies\": [],\n  \"checkin\": \"2026-02-28\",\n  \"checkout\": \"2026-03-02\",\n  \"refundableRatesOnly\": false,\n  \"boardType\": \"RO\",\n  \"maxPrebooks\": 5\n}'"
     }
    ],
    "deprecated": false
@@ -1047,7 +1047,7 @@
    "method": "POST",
    "path": "/rates/book",
    "name": "2. Complete a booking",
-   "description": "## Overview\n\n**Step 2 of 2** in the booking flow. Complete the booking by providing guest information and payment details. This confirms the reservation and creates the final booking.\n\n## When to Use\n\n- **After prebook** - Call this after creating a prebook session\n- **Payment processing** - Submit payment information to confirm booking\n- **Booking confirmation** - Finalize the reservation\n\n## What You Get\n\n- **Booking ID** - Unique identifier for the confirmed booking\n- **Hotel confirmation code** - Reference code from the hotel\n- **Complete booking details** - Dates, pricing, room information\n- **Cancellation policies** - Terms for cancelling the booking\n- **Guest information** - Confirmed guest details\n\n## Payment Methods\n\n- **ACC_CREDIT_CARD** - Direct credit card payment. In sandbox mode, this can be used to simulate a booking without getting charged.\n- **TRANSACTION** - Use when using Payment SDK (provide `transactionId`)\n- **WALLET** - Wallet payment method\n- **CREDIT** - Use account credit balance\n- **CREDIT_CARD** - Credit card payment via secure endpoint. Accepts any credit or debit card, including virtual credit cards. Send card details via `https://pci-book.liteapi.travel` using the `billingInfo` object. Contact the team to enable this on your API key.\n\n## Testing\n\nWhen testing sandbox bookings, simply use the `ACC_CREDIT_CARD` payment method. This allows you to simulate a booking without getting charged.\n\n## Required Information\n\n- **Prebook ID** - From the prebook step\n- **Guest details** - First name, last name, and email\n- **Payment information** - Payment method and details\n\n## Quick Start\n\nProvide the `prebookId`, guest information (firstName, lastName, email), and payment details. Returns confirmed booking with booking ID and confirmation code.\n\n## Vouchers\n\nA voucher applied at prebook is checked again when you book, before anything is charged or booked. The booking is refused with HTTP 400, and nothing is charged, when since the prebook the voucher was deactivated or deleted (`40033`), its validity period no longer includes the booking time (`40034`), its discount was changed so that it no longer gives the amount applied at prebook, or its minimum spend was raised above the price (`40035`), its usage limit was reached by other bookings (`40036`), or its remaining budget no longer covers the amount applied at prebook (`40037`). The amount applied at prebook is never changed at book: prebook again to apply the voucher as it is now. With `TRANSACTION_ID`, an authorised and not yet captured card payment of the prebook's own `transactionId` is cancelled when the booking is refused for its voucher, so the guest's card hold is released (unless an earlier booking attempt of the prebook is still open). When the voucher pays the whole price, the voucher amount is charged to your account's card at book; if that charge does not go through (for example the card asks for 3-D Secure, or it is declined), the booking is refused with HTTP 400 `40039` before anything is booked and the charge is cancelled. The same `clientReference` can be used again.",
+   "description": "## Overview\n\n**Step 2 of 2** in the booking flow. Complete the booking by providing guest information and payment details. This confirms the reservation and creates the final booking.\n\n## When to Use\n\n- **After prebook** - Call this after creating a prebook session\n- **Payment processing** - Submit payment information to confirm booking\n- **Booking confirmation** - Finalize the reservation\n\n## What You Get\n\n- **Booking ID** - Unique identifier for the confirmed booking\n- **Hotel confirmation code** - Reference code from the hotel\n- **Complete booking details** - Dates, pricing, room information\n- **Cancellation policies** - Terms for cancelling the booking\n- **Guest information** - Confirmed guest details\n\n## Payment Methods\n\n- **ACC_CREDIT_CARD** - Direct credit card payment. In sandbox mode, this can be used to simulate a booking without getting charged.\n- **TRANSACTION** - Use when using Payment SDK (provide `transactionId`)\n- **WALLET** - Wallet payment method\n- **CREDIT** - Use account credit balance\n- **CREDIT_CARD** - Credit card payment via secure endpoint. Accepts any credit or debit card, including virtual credit cards. Send card details via `https://pci-book.AlyaTrip API.travel` using the `billingInfo` object. Contact the team to enable this on your API key.\n\n## Testing\n\nWhen testing sandbox bookings, simply use the `ACC_CREDIT_CARD` payment method. This allows you to simulate a booking without getting charged.\n\n## Required Information\n\n- **Prebook ID** - From the prebook step\n- **Guest details** - First name, last name, and email\n- **Payment information** - Payment method and details\n\n## Quick Start\n\nProvide the `prebookId`, guest information (firstName, lastName, email), and payment details. Returns confirmed booking with booking ID and confirmation code.\n\n## Vouchers\n\nA voucher applied at prebook is checked again when you book, before anything is charged or booked. The booking is refused with HTTP 400, and nothing is charged, when since the prebook the voucher was deactivated or deleted (`40033`), its validity period no longer includes the booking time (`40034`), its discount was changed so that it no longer gives the amount applied at prebook, or its minimum spend was raised above the price (`40035`), its usage limit was reached by other bookings (`40036`), or its remaining budget no longer covers the amount applied at prebook (`40037`). The amount applied at prebook is never changed at book: prebook again to apply the voucher as it is now. With `TRANSACTION_ID`, an authorised and not yet captured card payment of the prebook's own `transactionId` is cancelled when the booking is refused for its voucher, so the guest's card hold is released (unless an earlier booking attempt of the prebook is still open). When the voucher pays the whole price, the voucher amount is charged to your account's card at book; if that charge does not go through (for example the card asks for 3-D Secure, or it is declined), the booking is refused with HTTP 400 `40039` before anything is booked and the charge is cancelled. The same `clientReference` can be used again.",
    "tags": [
     "Make bookings"
    ],
@@ -1166,7 +1166,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/rates/book?timeout=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"prebookId\": \"...\",\n  \"clientReference\": \"...\",\n  \"holder\": {},\n  \"guests\": [],\n  \"metadata\": {},\n  \"customTags\": {\n    \"SOURCE\": \"GOOGLE\",\n    \"TIER\": \"GOLD\"\n  },\n  \"payment\": \"...\",\n  \"guestPayment\": {}\n}'"
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/rates/book?timeout=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"prebookId\": \"...\",\n  \"clientReference\": \"...\",\n  \"holder\": {},\n  \"guests\": [],\n  \"metadata\": {},\n  \"customTags\": {\n    \"SOURCE\": \"GOOGLE\",\n    \"TIER\": \"GOLD\"\n  },\n  \"payment\": \"...\",\n  \"guestPayment\": {}\n}'"
     }
    ],
    "deprecated": false
@@ -1287,7 +1287,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/rates/prebook?timeout=YOUR_VALUE&includeCreditBalance=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"offerId\": \"...\",\n  \"usePaymentSdk\": false,\n  \"voucherCode\": \"...\",\n  \"addons\": [],\n  \"bedTypeIds\": [],\n  \"includeCreditBalance\": false,\n  \"payment\": {}\n}'"
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/rates/prebook?timeout=YOUR_VALUE&includeCreditBalance=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"offerId\": \"...\",\n  \"usePaymentSdk\": false,\n  \"voucherCode\": \"...\",\n  \"addons\": [],\n  \"bedTypeIds\": [],\n  \"includeCreditBalance\": false,\n  \"payment\": {}\n}'"
     }
    ],
    "deprecated": false
@@ -1299,7 +1299,7 @@
    "method": "POST",
    "path": "/rates/rebook",
    "name": "Complete a hard amendment (rebook)",
-   "description": "## Overview\n\n**Step 2 of 2** in the **hard amendment** flow. Use a `prebookId` produced by `POST /bookings/{bookingId}/alternative-prebooks` to create the replacement booking. On success, the new booking is created **and the original booking is automatically cancelled** — you do **not** need to call the cancel endpoint.\n\n## When to Use\n\n- **After alternative-prebooks** — Once the guest has chosen one of the alternative prebooks returned by `POST /bookings/{bookingId}/alternative-prebooks`.\n- **Date or occupancy changes** — The guest needs different check-in/check-out dates or a different number of adults/children at the same hotel.\n- **Hard amendments only** — For simple guest-name updates use `PUT /bookings/{bookingId}/amend` instead.\n\n## How It Works\n\n1. The provided `prebookId` is validated against the booking referenced by `existingBookingId` (it must have been produced by an `alternative-prebooks` call for that booking).\n2. The new booking is created with the supplier using the alternative rate.\n3. The original booking is then automatically cancelled. If the cancellation fails after the new booking is confirmed, the error is logged but the new booking is still returned — contact support to reconcile.\n\n## Payment\n\n- **Pay-at-property bookings are not supported.** Bookings paid at the property (`PROPERTY_PAY`) cannot be rebooked through this endpoint.\n- No payment is collected on this endpoint. The `payment.method` value is ignored — the request body must still include a `payment` object to satisfy the schema, but the server forces the method to `NONE` internally. Any price delta between the original and new rate is settled out of band.\n\n## Refundable vs Non-refundable Originals\n\n- **Refundable original** — Returns `200 OK` with the new booking, and the original is cancelled immediately.\n- **Non-refundable original** — Returns `202 Accepted` with a booking amendment record. The request is queued for the Nuitee operations team to handle manually (the original booking may incur cancellation fees).\n\n## Required Information\n\n- **prebookId** — A prebook session returned by `POST /bookings/{bookingId}/alternative-prebooks`.\n- **existingBookingId** — The `bookingId` of the original confirmed booking being replaced. Must match the `bookingId` that produced the prebook.\n- **holder** and **guests** — Same structure as `POST /rates/book`. If `holder` fields are empty they are copied from the original booking.\n\n## Quick Start\n\n1. Call `POST /bookings/{bookingId}/alternative-prebooks` and pick one of the returned `prebookId` values.\n2. Call this endpoint with that `prebookId`, the original `bookingId` as `existingBookingId`, and guest information.\n3. On success, the new booking is confirmed and the original is cancelled — no further calls are needed.",
+   "description": "## Overview\n\n**Step 2 of 2** in the **hard amendment** flow. Use a `prebookId` produced by `POST /bookings/{bookingId}/alternative-prebooks` to create the replacement booking. On success, the new booking is created **and the original booking is automatically cancelled** — you do **not** need to call the cancel endpoint.\n\n## When to Use\n\n- **After alternative-prebooks** — Once the guest has chosen one of the alternative prebooks returned by `POST /bookings/{bookingId}/alternative-prebooks`.\n- **Date or occupancy changes** — The guest needs different check-in/check-out dates or a different number of adults/children at the same hotel.\n- **Hard amendments only** — For simple guest-name updates use `PUT /bookings/{bookingId}/amend` instead.\n\n## How It Works\n\n1. The provided `prebookId` is validated against the booking referenced by `existingBookingId` (it must have been produced by an `alternative-prebooks` call for that booking).\n2. The new booking is created with the supplier using the alternative rate.\n3. The original booking is then automatically cancelled. If the cancellation fails after the new booking is confirmed, the error is logged but the new booking is still returned — contact support to reconcile.\n\n## Payment\n\n- **Pay-at-property bookings are not supported.** Bookings paid at the property (`PROPERTY_PAY`) cannot be rebooked through this endpoint.\n- No payment is collected on this endpoint. The `payment.method` value is ignored — the request body must still include a `payment` object to satisfy the schema, but the server forces the method to `NONE` internally. Any price delta between the original and new rate is settled out of band.\n\n## Refundable vs Non-refundable Originals\n\n- **Refundable original** — Returns `200 OK` with the new booking, and the original is cancelled immediately.\n- **Non-refundable original** — Returns `202 Accepted` with a booking amendment record. The request is queued for the AlyaTrip operations team to handle manually (the original booking may incur cancellation fees).\n\n## Required Information\n\n- **prebookId** — A prebook session returned by `POST /bookings/{bookingId}/alternative-prebooks`.\n- **existingBookingId** — The `bookingId` of the original confirmed booking being replaced. Must match the `bookingId` that produced the prebook.\n- **holder** and **guests** — Same structure as `POST /rates/book`. If `holder` fields are empty they are copied from the original booking.\n\n## Quick Start\n\n1. Call `POST /bookings/{bookingId}/alternative-prebooks` and pick one of the returned `prebookId` values.\n2. Call this endpoint with that `prebookId`, the original `bookingId` as `existingBookingId`, and guest information.\n3. On success, the new booking is confirmed and the original is cancelled — no further calls are needed.",
    "tags": [
     "Manage bookings"
    ],
@@ -1392,7 +1392,7 @@
     },
     {
      "code": "202",
-     "description": "Rebook request queued for manual handling. Returned when the original booking is **non-refundable** — the Nuitee operations team will process the amendment manually and any cancellation fees will be handled separately. No new booking is created at this point."
+     "description": "Rebook request queued for manual handling. Returned when the original booking is **non-refundable** — the AlyaTrip operations team will process the amendment manually and any cancellation fees will be handled separately. No new booking is created at this point."
     },
     {
      "code": "400",
@@ -1415,7 +1415,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/rates/rebook?timeout=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"prebookId\": \"...\",\n  \"existingBookingId\": \"...\",\n  \"clientReference\": \"...\",\n  \"holder\": {},\n  \"guests\": [],\n  \"payment\": {},\n  \"trackingId\": \"...\",\n  \"customTags\": {}\n}'"
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/rates/rebook?timeout=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"prebookId\": \"...\",\n  \"existingBookingId\": \"...\",\n  \"clientReference\": \"...\",\n  \"holder\": {},\n  \"guests\": [],\n  \"payment\": {},\n  \"trackingId\": \"...\",\n  \"customTags\": {}\n}'"
     }
    ],
    "deprecated": false
@@ -1478,7 +1478,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X PUT \"https://api.liteapi.travel/v3.0/bookings/{bookingId}?timeout=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X PUT \"https://api.AlyaTrip API.travel/v3.0/bookings/{bookingId}?timeout=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -1554,7 +1554,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X PUT \"https://api.liteapi.travel/v3.0/bookings/{bookingId}/amend\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"holder\": {},\n  \"guests\": [],\n  \"remarks\": \"...\"\n}'"
+     "code": "curl -X PUT \"https://api.AlyaTrip API.travel/v3.0/bookings/{bookingId}/amend\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"holder\": {},\n  \"guests\": [],\n  \"remarks\": \"...\"\n}'"
     }
    ],
    "deprecated": false
@@ -1576,7 +1576,7 @@
      "in": "path",
      "required": true,
      "type": "string",
-     "description": "LiteAPI booking ID returned from POST /experiences/bookings",
+     "description": "AlyaTrip API booking ID returned from POST /experiences/bookings",
      "example": null,
      "enum": null
     }
@@ -1604,7 +1604,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/experiences/bookings/{bookingId}\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/experiences/bookings/{bookingId}\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -1626,7 +1626,7 @@
      "in": "path",
      "required": true,
      "type": "string",
-     "description": "LiteAPI booking ID returned from POST /experiences/bookings",
+     "description": "AlyaTrip API booking ID returned from POST /experiences/bookings",
      "example": null,
      "enum": null
     }
@@ -1662,7 +1662,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/experiences/bookings/{bookingId}/cancel-preview\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/experiences/bookings/{bookingId}/cancel-preview\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -1904,7 +1904,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/experiences/tours?language=YOUR_VALUE&currency=YOUR_VALUE&textSearch=YOUR_VALUE&location[latitude]=YOUR_VALUE&location[longitude]=YOUR_VALUE&location[radiusKm]=YOUR_VALUE&dateRange[from]=YOUR_VALUE&dateRange[to]=YOUR_VALUE&languages=YOUR_VALUE&price[min]=YOUR_VALUE&price[max]=YOUR_VALUE&categories=YOUR_VALUE&rating[min]=YOUR_VALUE&rating[max]=YOUR_VALUE&duration[min]=YOUR_VALUE&duration[max]=YOUR_VALUE&flags=YOUR_VALUE&sort[field]=YOUR_VALUE&sort[direction]=YOUR_VALUE&pagination[limit]=YOUR_VALUE&pagination[offset]=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/experiences/tours?language=YOUR_VALUE&currency=YOUR_VALUE&textSearch=YOUR_VALUE&location[latitude]=YOUR_VALUE&location[longitude]=YOUR_VALUE&location[radiusKm]=YOUR_VALUE&dateRange[from]=YOUR_VALUE&dateRange[to]=YOUR_VALUE&languages=YOUR_VALUE&price[min]=YOUR_VALUE&price[max]=YOUR_VALUE&categories=YOUR_VALUE&rating[min]=YOUR_VALUE&rating[max]=YOUR_VALUE&duration[min]=YOUR_VALUE&duration[max]=YOUR_VALUE&flags=YOUR_VALUE&sort[field]=YOUR_VALUE&sort[direction]=YOUR_VALUE&pagination[limit]=YOUR_VALUE&pagination[offset]=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -1980,7 +1980,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/experiences/tours/{id}?language=YOUR_VALUE&currency=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/experiences/tours/{id}?language=YOUR_VALUE&currency=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -2047,7 +2047,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/experiences/tours/{id}/availability?language=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/experiences/tours/{id}/availability?language=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -2165,7 +2165,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/experiences/tours/{id}/reviews?language=YOUR_VALUE&currency=YOUR_VALUE&limit=YOUR_VALUE&offset=YOUR_VALUE&sortBy=YOUR_VALUE&sortDirection=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/experiences/tours/{id}/reviews?language=YOUR_VALUE&currency=YOUR_VALUE&limit=YOUR_VALUE&offset=YOUR_VALUE&sortBy=YOUR_VALUE&sortDirection=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -2190,7 +2190,7 @@
       "name": "prebookId",
       "type": "string",
       "required": false,
-      "description": "LiteAPI prebook id from `POST /experiences/tours/{id}/prebooks`.",
+      "description": "AlyaTrip API prebook id from `POST /experiences/tours/{id}/prebooks`.",
       "example": "tJHcT_KHA",
       "enum": null
      },
@@ -2288,7 +2288,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/experiences/bookings\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"prebookId\": \"tJHcT_KHA\",\n  \"billing\": {},\n  \"traveler\": {},\n  \"payment\": {},\n  \"customTags\": {\n    \"WHITELABEL_DOMAIN\": \"partner.example\"\n  }\n}'"
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/experiences/bookings\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"prebookId\": \"tJHcT_KHA\",\n  \"billing\": {},\n  \"traveler\": {},\n  \"payment\": {},\n  \"customTags\": {\n    \"WHITELABEL_DOMAIN\": \"partner.example\"\n  }\n}'"
     }
    ],
    "deprecated": false
@@ -2310,7 +2310,7 @@
      "in": "path",
      "required": true,
      "type": "string",
-     "description": "LiteAPI booking ID returned from POST /experiences/bookings",
+     "description": "AlyaTrip API booking ID returned from POST /experiences/bookings",
      "example": null,
      "enum": null
     }
@@ -2346,7 +2346,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/experiences/bookings/{bookingId}/cancel\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/experiences/bookings/{bookingId}/cancel\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -2457,7 +2457,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/experiences/tours/{id}/booking-options\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"language\": \"en\",\n  \"currency\": \"EUR\",\n  \"date\": \"2026-07-18\",\n  \"participants\": {\n    \"adult\": 2,\n    \"child\": 1\n  },\n  \"addons\": []\n}'"
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/experiences/tours/{id}/booking-options\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"language\": \"en\",\n  \"currency\": \"EUR\",\n  \"date\": \"2026-07-18\",\n  \"participants\": {\n    \"adult\": 2,\n    \"child\": 1\n  },\n  \"addons\": []\n}'"
     }
    ],
    "deprecated": false
@@ -2577,7 +2577,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/experiences/tours/{id}/prebooks\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"selection\": {},\n  \"language\": \"en\",\n  \"currency\": \"EUR\",\n  \"clientReferenceId\": \"partner-ref-1\",\n  \"usePaymentSdk\": true,\n  \"voucherCode\": \"SUMMER25\",\n  \"payment\": {}\n}'"
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/experiences/tours/{id}/prebooks\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"selection\": {},\n  \"language\": \"en\",\n  \"currency\": \"EUR\",\n  \"clientReferenceId\": \"partner-ref-1\",\n  \"usePaymentSdk\": true,\n  \"voucherCode\": \"SUMMER25\",\n  \"payment\": {}\n}'"
     }
    ],
    "deprecated": false
@@ -2605,7 +2605,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/data/chains\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/data/chains\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -2660,7 +2660,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/data/cities?countryCode=YOUR_VALUE&timeout=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/data/cities?countryCode=YOUR_VALUE&timeout=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -2702,7 +2702,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/data/countries?timeout=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/data/countries?timeout=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -2744,7 +2744,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/data/currencies?timeout=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/data/currencies?timeout=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -2772,7 +2772,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/data/facilities\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/data/facilities\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -2845,7 +2845,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/data/hotel?hotelId=YOUR_VALUE&timeout=YOUR_VALUE&language=YOUR_VALUE&advancedAccessibilityOnly=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/data/hotel?hotelId=YOUR_VALUE&timeout=YOUR_VALUE&language=YOUR_VALUE&advancedAccessibilityOnly=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -2867,7 +2867,7 @@
      "in": "query",
      "required": true,
      "type": "string",
-     "description": "Unique ID of the hotel (liteAPI format)",
+     "description": "Unique ID of the hotel (AlyaTrip API format)",
      "example": "lp1897",
      "enum": null
     },
@@ -2909,7 +2909,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/data/hotel/ask?hotelId=YOUR_VALUE&query=YOUR_VALUE&allowWebSearch=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/data/hotel/ask?hotelId=YOUR_VALUE&query=YOUR_VALUE&allowWebSearch=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -2967,7 +2967,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/data/hotel/{hotelId}/registration\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/data/hotel/{hotelId}/registration\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -3021,7 +3021,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/data/hotel/{hotelId}/tax-schema\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/data/hotel/{hotelId}/tax-schema\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -3049,7 +3049,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/data/hotelTypes\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/data/hotelTypes\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -3293,7 +3293,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/data/hotels?countryCode=YOUR_VALUE&cityName=YOUR_VALUE&hotelName=YOUR_VALUE&offset=YOUR_VALUE&limit=YOUR_VALUE&lastUpdatedAt=YOUR_VALUE&longitude=YOUR_VALUE&latitude=YOUR_VALUE&radius=YOUR_VALUE&aiSearch=YOUR_VALUE&timeout=YOUR_VALUE&zip=YOUR_VALUE&minRating=YOUR_VALUE&minReviewsCount=YOUR_VALUE&facilityIds=YOUR_VALUE&hotelTypeIds=YOUR_VALUE&chainIds=YOUR_VALUE&strictFacilitiesFiltering=YOUR_VALUE&starRating=YOUR_VALUE&placeId=YOUR_VALUE&language=YOUR_VALUE&hotelIds=YOUR_VALUE&advancedAccessibilityOnly=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/data/hotels?countryCode=YOUR_VALUE&cityName=YOUR_VALUE&hotelName=YOUR_VALUE&offset=YOUR_VALUE&limit=YOUR_VALUE&lastUpdatedAt=YOUR_VALUE&longitude=YOUR_VALUE&latitude=YOUR_VALUE&radius=YOUR_VALUE&aiSearch=YOUR_VALUE&timeout=YOUR_VALUE&zip=YOUR_VALUE&minRating=YOUR_VALUE&minReviewsCount=YOUR_VALUE&facilityIds=YOUR_VALUE&hotelTypeIds=YOUR_VALUE&chainIds=YOUR_VALUE&strictFacilitiesFiltering=YOUR_VALUE&starRating=YOUR_VALUE&placeId=YOUR_VALUE&language=YOUR_VALUE&hotelIds=YOUR_VALUE&advancedAccessibilityOnly=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -3402,7 +3402,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/data/hotels/room-search?query=YOUR_VALUE&limit=YOUR_VALUE&placeId=YOUR_VALUE&latitude=YOUR_VALUE&longitude=YOUR_VALUE&radius=YOUR_VALUE&city=YOUR_VALUE&country=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/data/hotels/room-search?query=YOUR_VALUE&limit=YOUR_VALUE&placeId=YOUR_VALUE&latitude=YOUR_VALUE&longitude=YOUR_VALUE&radius=YOUR_VALUE&city=YOUR_VALUE&country=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -3466,7 +3466,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/data/hotels/semantic-search?query=YOUR_VALUE&limit=YOUR_VALUE&min_rating=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/data/hotels/semantic-search?query=YOUR_VALUE&limit=YOUR_VALUE&min_rating=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -3508,7 +3508,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/data/iataCodes?timeout=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/data/iataCodes?timeout=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -3536,7 +3536,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/data/languages\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/data/languages\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -3614,7 +3614,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/data/places?textQuery=YOUR_VALUE&type=YOUR_VALUE&language=YOUR_VALUE&clientIP=YOUR_VALUE&sessionId=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/data/places?textQuery=YOUR_VALUE&type=YOUR_VALUE&language=YOUR_VALUE&clientIP=YOUR_VALUE&sessionId=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -3674,7 +3674,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/data/places/{placeId}?language=YOUR_VALUE&sessionId=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/data/places/{placeId}?language=YOUR_VALUE&sessionId=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -3765,7 +3765,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/data/reviews?hotelId=YOUR_VALUE&limit=YOUR_VALUE&offset=YOUR_VALUE&timeout=YOUR_VALUE&getSentiment=YOUR_VALUE&language=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/data/reviews?hotelId=YOUR_VALUE&limit=YOUR_VALUE&offset=YOUR_VALUE&timeout=YOUR_VALUE&getSentiment=YOUR_VALUE&language=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -3777,7 +3777,7 @@
    "method": "POST",
    "path": "/data/hotel/description-evaluation",
    "name": "Evaluate a hotel description (Beta)",
-   "description": "## Overview\n\n**Beta Feature** - Check a customer-written hotel description against LiteAPI hotel data. The check compares the text with the hotel's static record (name, description, important information, facilities, rooms, policies, location, stars, and nearby places) and with stored guest-review sentiment. It does not fetch live reviews.\n\n**Access**: enterprise API keys only. Other keys receive `403`.\n\n**Rate Limiting**: This endpoint is rate-limited to **10 requests per minute** per API key for both sandbox and production API keys. Exceeding this limit returns `429 Too Many Requests`.\n\n## What You Get\n\n- `verdict`: `pass` when there are no flags, `review` when there is a minor or unverified flag and no red flag, `fail` when any flag is red. The verdict is computed from the flags.\n- `confidence`: the model's certainty in that judgment, from 0 to 1. It is not a second verdict and it is not a writing-quality score.\n- `flags`: concrete claims in the submitted text.\n\n## Flag severity\n\n- `red`: the text contradicts hotel data or stored sentiment. `evidence` quotes the contradicting fact.\n- `minor`: the text matches hotel data but overstates it (distance, star level, or policy strength). `evidence` is set.\n- `unverified`: a concrete fact in the text that our data neither supports nor contradicts. `evidence` is null. A swimming pool that is absent from facilities, rooms, the hotel description, important information, and sentiment is unverified, not red.\n\nMarketing with no checkable fact (`perfect getaway`, `unforgettable stay`) produces no flag.\n\n`description` is rejected above 20,000 characters. It is not truncated. `language` selects the language of `summary` and each `explanation` and defaults to `en`. The description itself may be any language.\n\nHotel facts are resolved server-side from `hotelId`. A child property is checked against its parent record. The response `hotelId` is the id you sent.\n\nIf the model call fails, the endpoint returns `500`. It does not return a pass it did not compute.\n\n**Note:** This is a beta feature and may be subject to changes.",
+   "description": "## Overview\n\n**Beta Feature** - Check a customer-written hotel description against AlyaTrip API hotel data. The check compares the text with the hotel's static record (name, description, important information, facilities, rooms, policies, location, stars, and nearby places) and with stored guest-review sentiment. It does not fetch live reviews.\n\n**Access**: enterprise API keys only. Other keys receive `403`.\n\n**Rate Limiting**: This endpoint is rate-limited to **10 requests per minute** per API key for both sandbox and production API keys. Exceeding this limit returns `429 Too Many Requests`.\n\n## What You Get\n\n- `verdict`: `pass` when there are no flags, `review` when there is a minor or unverified flag and no red flag, `fail` when any flag is red. The verdict is computed from the flags.\n- `confidence`: the model's certainty in that judgment, from 0 to 1. It is not a second verdict and it is not a writing-quality score.\n- `flags`: concrete claims in the submitted text.\n\n## Flag severity\n\n- `red`: the text contradicts hotel data or stored sentiment. `evidence` quotes the contradicting fact.\n- `minor`: the text matches hotel data but overstates it (distance, star level, or policy strength). `evidence` is set.\n- `unverified`: a concrete fact in the text that our data neither supports nor contradicts. `evidence` is null. A swimming pool that is absent from facilities, rooms, the hotel description, important information, and sentiment is unverified, not red.\n\nMarketing with no checkable fact (`perfect getaway`, `unforgettable stay`) produces no flag.\n\n`description` is rejected above 20,000 characters. It is not truncated. `language` selects the language of `summary` and each `explanation` and defaults to `en`. The description itself may be any language.\n\nHotel facts are resolved server-side from `hotelId`. A child property is checked against its parent record. The response `hotelId` is the id you sent.\n\nIf the model call fails, the endpoint returns `500`. It does not return a pass it did not compute.\n\n**Note:** This is a beta feature and may be subject to changes.",
    "tags": [
     "Hotels"
    ],
@@ -3790,7 +3790,7 @@
       "name": "hotelId",
       "type": "string",
       "required": true,
-      "description": "Unique ID of the hotel (liteAPI format).",
+      "description": "Unique ID of the hotel (AlyaTrip API format).",
       "example": "lp1897",
       "enum": null
      },
@@ -3851,7 +3851,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/data/hotel/description-evaluation\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"hotelId\": \"lp1897\",\n  \"description\": \"Guests can relax by the swimming pool. Pets are welcome. The hotel is steps from the beach.\",\n  \"language\": \"en\"\n}'"
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/data/hotel/description-evaluation\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"hotelId\": \"lp1897\",\n  \"description\": \"Guests can relax by the swimming pool. Pets are welcome. The hotel is steps from the beach.\",\n  \"language\": \"en\"\n}'"
     }
    ],
    "deprecated": false
@@ -3876,7 +3876,7 @@
       "name": "hotelId",
       "type": "string",
       "required": true,
-      "description": "Unique ID of the hotel (liteAPI format)",
+      "description": "Unique ID of the hotel (AlyaTrip API format)",
       "example": "lp1897",
       "enum": null
      },
@@ -3968,7 +3968,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/data/hotel/highlights\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"hotelId\": \"lp1897\",\n  \"language\": \"en\",\n  \"count\": 3,\n  \"tone\": \"professional and inviting\",\n  \"style\": \"short titles, one sentence descriptions\",\n  \"highlights\": []\n}'"
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/data/hotel/highlights\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"hotelId\": \"lp1897\",\n  \"language\": \"en\",\n  \"count\": 3,\n  \"tone\": \"professional and inviting\",\n  \"style\": \"short titles, one sentence descriptions\",\n  \"highlights\": []\n}'"
     }
    ],
    "deprecated": false
@@ -3996,7 +3996,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/guests\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/guests\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -4038,7 +4038,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/guests/{guestId}\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/guests/{guestId}\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -4076,7 +4076,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/guests/{guestId}/bookings\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/guests/{guestId}/bookings\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -4118,7 +4118,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/guests/{guestId}/loyalty-points\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/guests/{guestId}/loyalty-points\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -4160,7 +4160,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/guests/{guestId}/vouchers\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/guests/{guestId}/vouchers\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -4188,7 +4188,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/loyalties\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/loyalties\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -4252,7 +4252,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/guests/{guestId}/loyalty-points/redeem\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"points\": 100,\n  \"currency\": \"USD\"\n}'"
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/guests/{guestId}/loyalty-points/redeem\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"points\": 100,\n  \"currency\": \"USD\"\n}'"
     }
    ],
    "deprecated": false
@@ -4309,7 +4309,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X PUT \"https://api.liteapi.travel/v3.0/loyalties\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"status\": \"...\",\n  \"cashbackRate\": 0\n}'"
+     "code": "curl -X PUT \"https://api.AlyaTrip API.travel/v3.0/loyalties\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"status\": \"...\",\n  \"cashbackRate\": 0\n}'"
     }
    ],
    "deprecated": false
@@ -4371,7 +4371,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/hotels/match/async/jobs/{jobId}\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/hotels/match/async/jobs/{jobId}\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -4429,7 +4429,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/hotels/match/async/jobs/{jobId}/status\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/hotels/match/async/jobs/{jobId}/status\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -4441,7 +4441,7 @@
    "method": "GET",
    "path": "/hotels/match/partners",
    "name": "List partners available for hotel ID mapping",
-   "description": "## Overview\n\nReturns every partner that can be used for hotel ID mapping, along with each partner's inventory coverage size (`mappings`). Use this list to discover which partner inventories can be aligned with Nuitee / liteAPI hotel IDs.\n\nHotel mapping connects a partner's hotel identifiers to Nuitee catalogue IDs so you can shop, book, and enrich content against a single inventory.\n\n## When to Use\n\n- **Before mapping IDs** - Confirm the partner name to pass into `POST /hotels/match/partners/with-id`\n- **Coverage checks** - Compare `mappings` counts to estimate how much of a partner's inventory is already linked\n- **Partner selectors** - Populate UI or automation dropdowns with supported partners\n- **Onboarding** - Discover which OTAs / suppliers are available for ID-to-ID mapping\n\n## What You Get\n\n- **Partner names** - Exact strings to send as the `partner` form field on the map endpoint\n- **Inventory size** - `mappings` count per partner (known ID links in the mapping catalogue)\n- **Sorted list** - Partners ordered by mapping count, descending\n\n## Key Features\n\n- **No request body**: Simple authenticated GET\n- **Case-insensitive partner names upstream**: Prefer the exact `partner` string from this response\n- **Accounts without suppliers**: Allowed to call hotel mapping endpoints (standard auth still applies)\n\n## Quick Start\n\n1. Authenticate with your LiteAPI `X-API-Key`\n2. Call `GET /hotels/match/partners`\n3. Pick a `partner` value from the response\n4. Upload that partner's hotel ID CSV to `POST /hotels/match/partners/with-id`\n\n**Rate limit:** 50 requests/min (production), 10 requests/min (sandbox).",
+   "description": "## Overview\n\nReturns every partner that can be used for hotel ID mapping, along with each partner's inventory coverage size (`mappings`). Use this list to discover which partner inventories can be aligned with AlyaTrip / AlyaTrip API hotel IDs.\n\nHotel mapping connects a partner's hotel identifiers to AlyaTrip catalogue IDs so you can shop, book, and enrich content against a single inventory.\n\n## When to Use\n\n- **Before mapping IDs** - Confirm the partner name to pass into `POST /hotels/match/partners/with-id`\n- **Coverage checks** - Compare `mappings` counts to estimate how much of a partner's inventory is already linked\n- **Partner selectors** - Populate UI or automation dropdowns with supported partners\n- **Onboarding** - Discover which OTAs / suppliers are available for ID-to-ID mapping\n\n## What You Get\n\n- **Partner names** - Exact strings to send as the `partner` form field on the map endpoint\n- **Inventory size** - `mappings` count per partner (known ID links in the mapping catalogue)\n- **Sorted list** - Partners ordered by mapping count, descending\n\n## Key Features\n\n- **No request body**: Simple authenticated GET\n- **Case-insensitive partner names upstream**: Prefer the exact `partner` string from this response\n- **Accounts without suppliers**: Allowed to call hotel mapping endpoints (standard auth still applies)\n\n## Quick Start\n\n1. Authenticate with your AlyaTrip API `X-API-Key`\n2. Call `GET /hotels/match/partners`\n3. Pick a `partner` value from the response\n4. Upload that partner's hotel ID CSV to `POST /hotels/match/partners/with-id`\n\n**Rate limit:** 50 requests/min (production), 10 requests/min (sandbox).",
    "tags": [
     "Hotel Match"
    ],
@@ -4477,7 +4477,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/hotels/match/partners\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/hotels/match/partners\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -4527,7 +4527,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/rooms/match/async/jobs/{jobId}\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/rooms/match/async/jobs/{jobId}\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -4577,7 +4577,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/rooms/match/async/matches/{hotelId}\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/rooms/match/async/matches/{hotelId}\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -4589,7 +4589,7 @@
    "method": "POST",
    "path": "/hotels/match/async",
    "name": "Submit an async hotel-match batch job",
-   "description": "## Overview\n\nUpload an onboarding CSV of hotel rows (name, country, optional address/coordinates) and start an async **content-based** hotel matching job. Returns immediately with a `job_id` to poll.\n\nUse this when partner hotel IDs are unavailable and you need to match hotels by content against Nuitee inventory.\n\n## When to Use\n\n- **Bulk onboarding** - Match many hotels by name/location when partner IDs are not available\n- **Large files** - Jobs above the inline row limit are processed via chunked workers\n- **GCS workflows** - Submit with `input_gcs` / `output_gcs` for large files outside the API body limit\n\n## What You Get\n\n- **202 Accepted** - Initial `JobStatus` with `status: queued` and `job_id`\n- **Progress polling** - Use `GET /hotels/match/async/jobs/{jobId}/status` until `status` is `done` or `error`\n- **Result CSV** - Download via `GET /hotels/match/async/jobs/{jobId}` when complete\n\n## Quick Start\n\n1. POST `multipart/form-data` with `file` (CSV), or JSON `{ \"input_gcs\": \"gs://...\" }` for large files\n2. Poll status with the returned `job_id`\n3. Download the result CSV when `status` is `done`\n\nInput CSV must include `name` and `country` columns (accepted header aliases vary upstream). Optional `output_gcs` writes the result directly to GCS instead of returning CSV through the API.\n\nAuthenticate with your LiteAPI `X-API-Key`.\n\n**Rate limit:** 50 requests/min (production), 10 requests/min (sandbox).\n\n**Platform note:** Multipart uploads are capped at 32 MiB through this API hop — use GCS input mode for larger files.",
+   "description": "## Overview\n\nUpload an onboarding CSV of hotel rows (name, country, optional address/coordinates) and start an async **content-based** hotel matching job. Returns immediately with a `job_id` to poll.\n\nUse this when partner hotel IDs are unavailable and you need to match hotels by content against AlyaTrip inventory.\n\n## When to Use\n\n- **Bulk onboarding** - Match many hotels by name/location when partner IDs are not available\n- **Large files** - Jobs above the inline row limit are processed via chunked workers\n- **GCS workflows** - Submit with `input_gcs` / `output_gcs` for large files outside the API body limit\n\n## What You Get\n\n- **202 Accepted** - Initial `JobStatus` with `status: queued` and `job_id`\n- **Progress polling** - Use `GET /hotels/match/async/jobs/{jobId}/status` until `status` is `done` or `error`\n- **Result CSV** - Download via `GET /hotels/match/async/jobs/{jobId}` when complete\n\n## Quick Start\n\n1. POST `multipart/form-data` with `file` (CSV), or JSON `{ \"input_gcs\": \"gs://...\" }` for large files\n2. Poll status with the returned `job_id`\n3. Download the result CSV when `status` is `done`\n\nInput CSV must include `name` and `country` columns (accepted header aliases vary upstream). Optional `output_gcs` writes the result directly to GCS instead of returning CSV through the API.\n\nAuthenticate with your AlyaTrip API `X-API-Key`.\n\n**Rate limit:** 50 requests/min (production), 10 requests/min (sandbox).\n\n**Platform note:** Multipart uploads are capped at 32 MiB through this API hop — use GCS input mode for larger files.",
    "tags": [
     "Async Hotel Match"
    ],
@@ -4651,7 +4651,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/hotels/match/async\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"file\": \"...\",\n  \"output_gcs\": \"gs://my-bucket/results/hotels.csv\"\n}'"
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/hotels/match/async\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"file\": \"...\",\n  \"output_gcs\": \"gs://my-bucket/results/hotels.csv\"\n}'"
     }
    ],
    "deprecated": false
@@ -4662,8 +4662,8 @@
    "groupSlug": "mapping",
    "method": "POST",
    "path": "/hotels/match/partners/with-id",
-   "name": "Map partner hotel IDs to Nuitee inventory",
-   "description": "## Overview\n\nMaps a specific partner's hotel inventory to Nuitee / liteAPI catalogue IDs. Upload a CSV of partner hotel IDs and receive a result CSV that links each row to Nuitee property identifiers.\n\nThis is the synchronous **partner ID → Nuitee ID** mapping path. Processing runs in one request: CSV in, mapped CSV out (plus an `X-Mapping-Summary` header with outcome counts).\n\n## When to Use\n\n- **Partner inventory alignment** - Convert Booking.com, Expedia, or other partner hotel IDs into Nuitee `core_property_id` / `lite_property_id`\n- **Bulk ID resolution** - Map large partner ID lists in a single call\n- **Coverage analysis** - Use `matched`, `review`, `not_found`, and `invalid` counts from `X-Mapping-Summary`\n- **Content & rates pipelines** - Resolve partner IDs before search, booking, or enrichment against Nuitee inventory\n\n## What You Get\n\n- **Result CSV** - Per-row mapping outcomes with columns such as `input_id`, `status`, `resolution`, `core_property_id`, `lite_property_id`, `candidate_core_ids`\n- **Summary header** - `X-Mapping-Summary` JSON with `rows`, `matched`, `review`, `not_found`, `invalid`\n- **Download filename** - `Content-Disposition` attachment name from the server (for example `id-mapping-Expedia.csv`)\n\n## Key Features\n\n- **Partner-scoped**: Mapping runs against one partner inventory at a time (`partner` form field)\n- **Flexible CSV input**: Single ID column (with or without header), or multi-column files with a recognized ID header\n- **Optional geo columns**: Latitude/longitude improve resolution when partner IDs are ambiguous\n- **Streamed response**: Result CSV is streamed; there is no `{\"data\": ...}` JSON wrapper\n\n## Quick Start\n\n1. Call `GET /hotels/match/partners` and copy the partner name\n2. Prepare a CSV of that partner's hotel IDs\n3. `POST` `multipart/form-data` with:\n   - `partner` — partner name from step 1\n   - `file` — the CSV\n4. Save the response body as CSV and read `X-Mapping-Summary` for counts\n\n**Accepted ID column names** (case-insensitive): `id`, `hotel_id`, `hotelid`, `hotel_code`, `provider_id`, `provider_hotel_id`, `provider_property_id`, `partner_id`, `partner_hotel_id`, `property_id`, `code`.\n\n**Example curl:**\n\n```bash\ncurl --request POST \\\n  --url \"https://api.liteapi.travel/v3.0/hotels/match/partners/with-id\" \\\n  --header \"X-API-Key: YOUR_API_KEY\" \\\n  --form \"partner=Booking.com\" \\\n  --form \"file=@/path/to/partner-ids.csv;type=text/csv\"\n```\n\nAuthenticate with your LiteAPI `X-API-Key`.\n\n**Rate limit:** 50 requests/min (production), 10 requests/min (sandbox).\n\n**Platform note:** Cloud Run and the global load balancer cap request/response bodies at 32 MiB. Larger uploads may not fully pass through this API hop.",
+   "name": "Map partner hotel IDs to AlyaTrip inventory",
+   "description": "## Overview\n\nMaps a specific partner's hotel inventory to AlyaTrip / AlyaTrip API catalogue IDs. Upload a CSV of partner hotel IDs and receive a result CSV that links each row to AlyaTrip property identifiers.\n\nThis is the synchronous **partner ID → AlyaTrip ID** mapping path. Processing runs in one request: CSV in, mapped CSV out (plus an `X-Mapping-Summary` header with outcome counts).\n\n## When to Use\n\n- **Partner inventory alignment** - Convert Booking.com, Expedia, or other partner hotel IDs into AlyaTrip `core_property_id` / `lite_property_id`\n- **Bulk ID resolution** - Map large partner ID lists in a single call\n- **Coverage analysis** - Use `matched`, `review`, `not_found`, and `invalid` counts from `X-Mapping-Summary`\n- **Content & rates pipelines** - Resolve partner IDs before search, booking, or enrichment against AlyaTrip inventory\n\n## What You Get\n\n- **Result CSV** - Per-row mapping outcomes with columns such as `input_id`, `status`, `resolution`, `core_property_id`, `lite_property_id`, `candidate_core_ids`\n- **Summary header** - `X-Mapping-Summary` JSON with `rows`, `matched`, `review`, `not_found`, `invalid`\n- **Download filename** - `Content-Disposition` attachment name from the server (for example `id-mapping-Expedia.csv`)\n\n## Key Features\n\n- **Partner-scoped**: Mapping runs against one partner inventory at a time (`partner` form field)\n- **Flexible CSV input**: Single ID column (with or without header), or multi-column files with a recognized ID header\n- **Optional geo columns**: Latitude/longitude improve resolution when partner IDs are ambiguous\n- **Streamed response**: Result CSV is streamed; there is no `{\"data\": ...}` JSON wrapper\n\n## Quick Start\n\n1. Call `GET /hotels/match/partners` and copy the partner name\n2. Prepare a CSV of that partner's hotel IDs\n3. `POST` `multipart/form-data` with:\n   - `partner` — partner name from step 1\n   - `file` — the CSV\n4. Save the response body as CSV and read `X-Mapping-Summary` for counts\n\n**Accepted ID column names** (case-insensitive): `id`, `hotel_id`, `hotelid`, `hotel_code`, `provider_id`, `provider_hotel_id`, `provider_property_id`, `partner_id`, `partner_hotel_id`, `property_id`, `code`.\n\n**Example curl:**\n\n```bash\ncurl --request POST \\\n  --url \"https://api.AlyaTrip API.travel/v3.0/hotels/match/partners/with-id\" \\\n  --header \"X-API-Key: YOUR_API_KEY\" \\\n  --form \"partner=Booking.com\" \\\n  --form \"file=@/path/to/partner-ids.csv;type=text/csv\"\n```\n\nAuthenticate with your AlyaTrip API `X-API-Key`.\n\n**Rate limit:** 50 requests/min (production), 10 requests/min (sandbox).\n\n**Platform note:** Cloud Run and the global load balancer cap request/response bodies at 32 MiB. Larger uploads may not fully pass through this API hop.",
    "tags": [
     "Hotel Match"
    ],
@@ -4676,7 +4676,7 @@
       "name": "partner",
       "type": "string",
       "required": true,
-      "description": "Partner name from GET /hotels/match/partners. Selects which partner inventory to map against Nuitee.",
+      "description": "Partner name from GET /hotels/match/partners. Selects which partner inventory to map against AlyaTrip.",
       "example": "Expedia",
       "enum": null
      },
@@ -4684,7 +4684,7 @@
       "name": "file",
       "type": "string(binary)",
       "required": true,
-      "description": "CSV of partner hotel IDs to map to Nuitee inventory",
+      "description": "CSV of partner hotel IDs to map to AlyaTrip inventory",
       "example": null,
       "enum": null
      }
@@ -4694,7 +4694,7 @@
    "responses": [
     {
      "code": "200",
-     "description": "Result CSV mapping partner IDs to Nuitee inventory"
+     "description": "Result CSV mapping partner IDs to AlyaTrip inventory"
     },
     {
      "code": "400",
@@ -4729,7 +4729,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/hotels/match/partners/with-id\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"partner\": \"Expedia\",\n  \"file\": \"...\"\n}'"
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/hotels/match/partners/with-id\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"partner\": \"Expedia\",\n  \"file\": \"...\"\n}'"
     }
    ],
    "deprecated": false
@@ -4815,7 +4815,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/rooms/group\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"debug\": false,\n  \"propertyName\": \"Azure Bay Resort\",\n  \"propertyId\": \"property-001\",\n  \"parameters\": {},\n  \"supplierList\": []\n}'"
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/rooms/group\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"debug\": false,\n  \"propertyName\": \"Azure Bay Resort\",\n  \"propertyId\": \"property-001\",\n  \"parameters\": {},\n  \"supplierList\": []\n}'"
     }
    ],
    "deprecated": false
@@ -4901,7 +4901,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/rooms/group/with-reference\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"hotelId\": \"hotel-1\",\n  \"chunkKey\": \"chunk-1\",\n  \"threshold\": 0.8,\n  \"references\": [],\n  \"suppliers\": []\n}'"
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/rooms/group/with-reference\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"hotelId\": \"hotel-1\",\n  \"chunkKey\": \"chunk-1\",\n  \"threshold\": 0.8,\n  \"references\": [],\n  \"suppliers\": []\n}'"
     }
    ],
    "deprecated": false
@@ -4995,7 +4995,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/rooms/match\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"hotelId\": \"lpfc771\",\n  \"chunkKey\": \"chunk-1\",\n  \"threshold\": 0.5,\n  \"topK\": 3,\n  \"references\": [],\n  \"suppliers\": []\n}'"
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/rooms/match\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"hotelId\": \"lpfc771\",\n  \"chunkKey\": \"chunk-1\",\n  \"threshold\": 0.5,\n  \"topK\": 3,\n  \"references\": [],\n  \"suppliers\": []\n}'"
     }
    ],
    "deprecated": false
@@ -5073,7 +5073,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/rooms/match/async\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"hotelId\": \"lp32f8b\",\n  \"referenceRooms\": [],\n  \"roomNames\": [\n    \"Deluxe King\",\n    \"Standard Twin Room\",\n    \"1 King Junior Suite\"\n  ]\n}'"
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/rooms/match/async\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"hotelId\": \"lp32f8b\",\n  \"referenceRooms\": [],\n  \"roomNames\": [\n    \"Deluxe King\",\n    \"Standard Twin Room\",\n    \"1 King Junior Suite\"\n  ]\n}'"
     }
    ],
    "deprecated": false
@@ -5154,7 +5154,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/prices/city?countryCode=YOUR_VALUE&cityName=YOUR_VALUE&fromDate=YOUR_VALUE&toDate=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/prices/city?countryCode=YOUR_VALUE&cityName=YOUR_VALUE&fromDate=YOUR_VALUE&toDate=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -5226,7 +5226,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/prices/hotels?hotelIds=YOUR_VALUE&fromDate=YOUR_VALUE&toDate=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/prices/hotels?hotelIds=YOUR_VALUE&fromDate=YOUR_VALUE&toDate=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -5238,7 +5238,7 @@
    "method": "GET",
    "path": "/prices/public",
    "name": "Get cached public price for a hotel",
-   "description": "## Overview\n\nRetrieve cached public price data for a specific hotel and occupancy. This endpoint returns pricing information sourced from public booking platforms (e.g., Booking.com, Expedia) that has been pre-fetched and cached. It applies occupancy canonicalization automatically, so callers don't need to replicate that logic.\n\n**⚠️ Beta Feature**: This endpoint is currently in beta. The API structure and behavior may change in future versions.\n\n**Pricing**: $0.02 per request\n\n**Rate Limiting**: This endpoint is rate-limited to **10 requests per minute** for both sandbox and production API keys. Exceeding this limit will result in a `429 Too Many Requests` response.\n\n## When to Use\n\n- **Price comparison** - Compare your negotiated rates against publicly available prices\n- **Rate validation** - Verify that your offered rates are competitive before displaying to end users\n- **Market intelligence** - Understand public pricing trends for specific hotels and dates\n\n## What You Get\n\n- **amount** - The best (lowest) cached public price for the stay in the specified currency\n- **nightlyAmount** - The best (lowest) nightly public price\n- **nightlyRateWithFees** / **stayTotalWithFees** - The best offer's nightly price and stay total including taxes and fees, when the source showed them\n- **currency** - Currency code (USD)\n- **provider** - Normalized provider identifier for the best offer (e.g., `cheaptickets`)\n- **rawObservedText** - Raw observed price text from the source\n- **offers** - Public price offers from multiple booking providers, each with its stay total including taxes and fees (`stayTotalWithFees`) when the source showed one\n- **fetchedAt** - When the price was last retrieved from the source\n- **expiresAt** - When this cached price expires and should no longer be used\n\n## Key Features\n\n- **Occupancy-specific** - Prices are stored per occupancy configuration; query params must match write-time occupancy\n- **Negative cache aware** - Returns 404 for both cache misses and negative cache entries (hotels with no public price found)\n- **Low latency** - Direct cache lookup, no upstream API calls\n\n## Parameters\n\n- `hotelId` (required): The liteAPI hotel ID (e.g., `lpec902`)\n- `checkin` (required): Check-in date in YYYY-MM-DD format\n- `checkout` (required): Check-out date in YYYY-MM-DD format\n- `adults` (required): Number of adult guests\n- `childrenAges` (optional): Comma-separated ages of children (e.g., `5,8`)\n- `currency` (optional): Currency code; if present, must be `USD`",
+   "description": "## Overview\n\nRetrieve cached public price data for a specific hotel and occupancy. This endpoint returns pricing information sourced from public booking platforms (e.g., Booking.com, Expedia) that has been pre-fetched and cached. It applies occupancy canonicalization automatically, so callers don't need to replicate that logic.\n\n**⚠️ Beta Feature**: This endpoint is currently in beta. The API structure and behavior may change in future versions.\n\n**Pricing**: $0.02 per request\n\n**Rate Limiting**: This endpoint is rate-limited to **10 requests per minute** for both sandbox and production API keys. Exceeding this limit will result in a `429 Too Many Requests` response.\n\n## When to Use\n\n- **Price comparison** - Compare your negotiated rates against publicly available prices\n- **Rate validation** - Verify that your offered rates are competitive before displaying to end users\n- **Market intelligence** - Understand public pricing trends for specific hotels and dates\n\n## What You Get\n\n- **amount** - The best (lowest) cached public price for the stay in the specified currency\n- **nightlyAmount** - The best (lowest) nightly public price\n- **nightlyRateWithFees** / **stayTotalWithFees** - The best offer's nightly price and stay total including taxes and fees, when the source showed them\n- **currency** - Currency code (USD)\n- **provider** - Normalized provider identifier for the best offer (e.g., `cheaptickets`)\n- **rawObservedText** - Raw observed price text from the source\n- **offers** - Public price offers from multiple booking providers, each with its stay total including taxes and fees (`stayTotalWithFees`) when the source showed one\n- **fetchedAt** - When the price was last retrieved from the source\n- **expiresAt** - When this cached price expires and should no longer be used\n\n## Key Features\n\n- **Occupancy-specific** - Prices are stored per occupancy configuration; query params must match write-time occupancy\n- **Negative cache aware** - Returns 404 for both cache misses and negative cache entries (hotels with no public price found)\n- **Low latency** - Direct cache lookup, no upstream API calls\n\n## Parameters\n\n- `hotelId` (required): The AlyaTrip API hotel ID (e.g., `lpec902`)\n- `checkin` (required): Check-in date in YYYY-MM-DD format\n- `checkout` (required): Check-out date in YYYY-MM-DD format\n- `adults` (required): Number of adult guests\n- `childrenAges` (optional): Comma-separated ages of children (e.g., `5,8`)\n- `currency` (optional): Currency code; if present, must be `USD`",
    "tags": [
     "Price Index"
    ],
@@ -5248,7 +5248,7 @@
      "in": "query",
      "required": true,
      "type": "string",
-     "description": "The liteAPI hotel ID",
+     "description": "The AlyaTrip API hotel ID",
      "example": "lpec902",
      "enum": null
     },
@@ -5331,7 +5331,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/prices/public?hotelId=YOUR_VALUE&checkin=YOUR_VALUE&checkout=YOUR_VALUE&adults=YOUR_VALUE&childrenAges=YOUR_VALUE&currency=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/prices/public?hotelId=YOUR_VALUE&checkin=YOUR_VALUE&checkout=YOUR_VALUE&adults=YOUR_VALUE&childrenAges=YOUR_VALUE&currency=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -5428,7 +5428,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/hotels/min-rates\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"hotelIds\": [\n    \"lp3803c\",\n    \"lp1f982\"\n  ],\n  \"occupancies\": [],\n  \"checkin\": \"2027-02-15\",\n  \"checkout\": \"2027-02-16\",\n  \"currency\": \"USD\",\n  \"guestNationality\": \"US\",\n  \"timeout\": 10\n}'"
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/hotels/min-rates\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"hotelIds\": [\n    \"lp3803c\",\n    \"lp1f982\"\n  ],\n  \"occupancies\": [],\n  \"checkin\": \"2027-02-15\",\n  \"checkout\": \"2027-02-16\",\n  \"currency\": \"USD\",\n  \"guestNationality\": \"US\",\n  \"timeout\": 10\n}'"
     }
    ],
    "deprecated": false
@@ -5453,7 +5453,7 @@
       "name": "hotelIds",
       "type": "array",
       "required": false,
-      "description": "An array of hotel IDs to search for availability and pricing. These are usually pulled from https://docs.liteapi.travel/reference/get_data-hotels. Cannot be combined with aiSearch.",
+      "description": "An array of hotel IDs to search for availability and pricing. These are usually pulled from https://docs.AlyaTrip API.travel/reference/get_data-hotels. Cannot be combined with aiSearch.",
       "example": [
        "lp1897"
       ],
@@ -5850,7 +5850,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/hotels/rates\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"hotelIds\": [\n    \"lp1897\"\n  ],\n  \"occupancies\": [],\n  \"currency\": \"USD\",\n  \"guestNationality\": \"US\",\n  \"checkin\": \"2027-01-15\",\n  \"checkout\": \"2027-01-16\",\n  \"timeout\": 6,\n  \"maxRatesPerHotel\": 1,\n  \"boardType\": \"BI,HB\",\n  \"refundableRatesOnly\": true,\n  \"roomAmenities\": [\n    1,\n    2,\n    3\n  ],\n  \"roomAmenitiesFilter\": \"1-2,3-4\",\n  \"amenityFilterLogic\": \"AND\",\n  \"bedTypes\": [\n    \"double\",\n    \"twin\"\n  ],\n  \"sort\": [\n    {\n      \"field\": \"top_picks\",\n      \"direction\": \"descending\"\n    }\n  ],\n  \"roomMapping\": true,\n  \"hotelName\": \"Hilton\",\n  \"countryCode\": \"US\",\n  \"cityName\": \"New York\",\n  \"latitude\": 34.052235,\n  \"longitude\": -118.243683,\n  \"radius\": 5000,\n  \"iataCode\": \"LAX\",\n  \"limit\": 10,\n  \"offset\": 0,\n  \"aiSearch\": \"Romantic getaway with Italian vibes in London near the London Eye\",\n  \"minReviewsCount\": 100,\n  \"minRating\": 4.5,\n  \"zip\": \"10012\",\n  \"placeId\": \"ChIJYeZuBI9YwokRjMDs_IEyCwo\",\n  \"starRating\": [\n    4,\n    5\n  ],\n  \"hotelTypeIds\": [\n    201,\n    204,\n    208\n  ],\n  \"chainIds\": [\n    14675,\n    14677\n  ],\n  \"facilities\": [\n    1,\n    2,\n    3\n  ],\n  \"strictFacilityFiltering\": true,\n  \"stream\": false,\n  \"advancedAccessibilityOnly\": true,\n  \"feed\": \"custom_feed\",\n  \"includeHotelData\": true,\n  \"margin\": 10,\n  \"sessionId\": \"pc-session-3f2504e0-4f89-11d3-9a0c-0305e82c3301\",\n  \"loyaltyProgram\": \"HH\",\n  \"loyaltyProgramDetails\": [\n    {\n      \"membershipId\": \"814125083\",\n      \"programId\": \"HH\"\n    }\n  ]\n}'"
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/hotels/rates\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"hotelIds\": [\n    \"lp1897\"\n  ],\n  \"occupancies\": [],\n  \"currency\": \"USD\",\n  \"guestNationality\": \"US\",\n  \"checkin\": \"2027-01-15\",\n  \"checkout\": \"2027-01-16\",\n  \"timeout\": 6,\n  \"maxRatesPerHotel\": 1,\n  \"boardType\": \"BI,HB\",\n  \"refundableRatesOnly\": true,\n  \"roomAmenities\": [\n    1,\n    2,\n    3\n  ],\n  \"roomAmenitiesFilter\": \"1-2,3-4\",\n  \"amenityFilterLogic\": \"AND\",\n  \"bedTypes\": [\n    \"double\",\n    \"twin\"\n  ],\n  \"sort\": [\n    {\n      \"field\": \"top_picks\",\n      \"direction\": \"descending\"\n    }\n  ],\n  \"roomMapping\": true,\n  \"hotelName\": \"Hilton\",\n  \"countryCode\": \"US\",\n  \"cityName\": \"New York\",\n  \"latitude\": 34.052235,\n  \"longitude\": -118.243683,\n  \"radius\": 5000,\n  \"iataCode\": \"LAX\",\n  \"limit\": 10,\n  \"offset\": 0,\n  \"aiSearch\": \"Romantic getaway with Italian vibes in London near the London Eye\",\n  \"minReviewsCount\": 100,\n  \"minRating\": 4.5,\n  \"zip\": \"10012\",\n  \"placeId\": \"ChIJYeZuBI9YwokRjMDs_IEyCwo\",\n  \"starRating\": [\n    4,\n    5\n  ],\n  \"hotelTypeIds\": [\n    201,\n    204,\n    208\n  ],\n  \"chainIds\": [\n    14675,\n    14677\n  ],\n  \"facilities\": [\n    1,\n    2,\n    3\n  ],\n  \"strictFacilityFiltering\": true,\n  \"stream\": false,\n  \"advancedAccessibilityOnly\": true,\n  \"feed\": \"custom_feed\",\n  \"includeHotelData\": true,\n  \"margin\": 10,\n  \"sessionId\": \"pc-session-3f2504e0-4f89-11d3-9a0c-0305e82c3301\",\n  \"loyaltyProgram\": \"HH\",\n  \"loyaltyProgramDetails\": [\n    {\n      \"membershipId\": \"814125083\",\n      \"programId\": \"HH\"\n    }\n  ]\n}'"
     }
    ],
    "deprecated": false
@@ -6015,7 +6015,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/hotels/rates/batch\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"hotelIds\": [\n    \"lp1897\"\n  ],\n  \"checkin\": \"2026-11-20\",\n  \"lengthsOfStay\": {\n    \"min\": 1,\n    \"max\": 2\n  },\n  \"occupancies\": [\n    {\n      \"adults\": 2,\n      \"children\": [\n        5\n      ]\n    }\n  ],\n  \"currency\": \"USD\",\n  \"guestNationality\": \"US\",\n  \"roomMapping\": true,\n  \"feeds\": [\n    \"airbnbcug\",\n    \"airbnbb2c\"\n  ],\n  \"feed\": \"airbnbcug\",\n  \"timeout\": 30,\n  \"maxRatesPerHotel\": 10,\n  \"refundableDeadlineDaysBeforeCheckin\": 5\n}'"
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/hotels/rates/batch\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"hotelIds\": [\n    \"lp1897\"\n  ],\n  \"checkin\": \"2026-11-20\",\n  \"lengthsOfStay\": {\n    \"min\": 1,\n    \"max\": 2\n  },\n  \"occupancies\": [\n    {\n      \"adults\": 2,\n      \"children\": [\n        5\n      ]\n    }\n  ],\n  \"currency\": \"USD\",\n  \"guestNationality\": \"US\",\n  \"roomMapping\": true,\n  \"feeds\": [\n    \"airbnbcug\",\n    \"airbnbb2c\"\n  ],\n  \"feed\": \"airbnbcug\",\n  \"timeout\": 30,\n  \"maxRatesPerHotel\": 10,\n  \"refundableDeadlineDaysBeforeCheckin\": 5\n}'"
     }
    ],
    "deprecated": false
@@ -6062,7 +6062,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/vouchers?page=YOUR_VALUE&limit=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/vouchers?page=YOUR_VALUE&limit=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -6090,7 +6090,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/vouchers/history\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/vouchers/history\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -6132,7 +6132,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/vouchers/{voucherID}\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/vouchers/{voucherID}\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -6299,7 +6299,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/vouchers\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"voucher_code\": \"...\",\n  \"discount_type\": \"...\",\n  \"discount_value\": 0,\n  \"minimum_spend\": 0,\n  \"maximum_discount_amount\": 0,\n  \"currency\": \"...\",\n  \"validity_start\": \"...\",\n  \"validity_end\": \"...\",\n  \"usages_limit\": 0,\n  \"status\": \"...\",\n  \"guest_id\": \"...\",\n  \"description\": \"...\",\n  \"terms_and_conditions\": \"...\",\n  \"budget\": 0\n}'"
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/vouchers\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"voucher_code\": \"...\",\n  \"discount_type\": \"...\",\n  \"discount_value\": 0,\n  \"minimum_spend\": 0,\n  \"maximum_discount_amount\": 0,\n  \"currency\": \"...\",\n  \"validity_start\": \"...\",\n  \"validity_end\": \"...\",\n  \"usages_limit\": 0,\n  \"status\": \"...\",\n  \"guest_id\": \"...\",\n  \"description\": \"...\",\n  \"terms_and_conditions\": \"...\",\n  \"budget\": 0\n}'"
     }
    ],
    "deprecated": false
@@ -6451,7 +6451,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X PUT \"https://api.liteapi.travel/v3.0/vouchers/{id}\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"voucher_code\": \"...\",\n  \"discount_type\": \"...\",\n  \"discount_value\": 0,\n  \"minimum_spend\": 0,\n  \"maximum_discount_amount\": 0,\n  \"currency\": \"...\",\n  \"validity_start\": \"...\",\n  \"validity_end\": \"...\",\n  \"usages_limit\": 0,\n  \"status\": \"...\",\n  \"budget\": 0\n}'"
+     "code": "curl -X PUT \"https://api.AlyaTrip API.travel/v3.0/vouchers/{id}\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"voucher_code\": \"...\",\n  \"discount_type\": \"...\",\n  \"discount_value\": 0,\n  \"minimum_spend\": 0,\n  \"maximum_discount_amount\": 0,\n  \"currency\": \"...\",\n  \"validity_start\": \"...\",\n  \"validity_end\": \"...\",\n  \"usages_limit\": 0,\n  \"status\": \"...\",\n  \"budget\": 0\n}'"
     }
    ],
    "deprecated": false
@@ -6508,7 +6508,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X PUT \"https://api.liteapi.travel/v3.0/vouchers/{id}/status\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"status\": \"...\"\n}'"
+     "code": "curl -X PUT \"https://api.AlyaTrip API.travel/v3.0/vouchers/{id}/status\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"status\": \"...\"\n}'"
     }
    ],
    "deprecated": false
@@ -6558,7 +6558,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X DELETE \"https://api.liteapi.travel/v3.0/vouchers/{id}/\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X DELETE \"https://api.AlyaTrip API.travel/v3.0/vouchers/{id}/\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -6636,7 +6636,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/data/flights/airlines?q=YOUR_VALUE&limit=YOUR_VALUE&activeOnly=YOUR_VALUE&alliance=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/data/flights/airlines?q=YOUR_VALUE&limit=YOUR_VALUE&activeOnly=YOUR_VALUE&alliance=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -6682,7 +6682,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/data/flights/airlines/iatas?activeOnly=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/data/flights/airlines/iatas?activeOnly=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -6732,7 +6732,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/data/flights/airlines/iatas/{iataCode}\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/data/flights/airlines/iatas/{iataCode}\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -6782,7 +6782,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/data/flights/airports?q=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/data/flights/airports?q=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -6832,7 +6832,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/data/flights/airports/iatas?q=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/data/flights/airports/iatas?q=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -6882,7 +6882,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/data/flights/airports/iatas/{iataCode}\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/data/flights/airports/iatas/{iataCode}\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -6945,7 +6945,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/flights/bookings?airlinePnr=YOUR_VALUE&lastName=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/flights/bookings?airlinePnr=YOUR_VALUE&lastName=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -6995,7 +6995,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/flights/bookings/{bookingId}\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/flights/bookings/{bookingId}\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -7007,7 +7007,7 @@
    "method": "GET",
    "path": "/flights/bookings/{bookingId}/cancellations",
    "name": "Get cancellation quote",
-   "description": "## Overview\n\nReturns refund eligibility, estimated refund amounts, and penalty details for a booking **without actually cancelling it**. Use this before calling `POST /flights/bookings/{bookingId}/cancellations` to understand the financial impact of cancellation.\n\n## When to Use\n\n- **Pre-cancellation review** — Show the customer the potential maximum refund (not guaranteed) before they confirm cancellation\n- **Refund estimation** — Display potential maximum refund and penalty amounts in the booking management UI (refund is not granted until cancel completes)\n- **Eligibility check** — Determine whether the booking is within the void window (`isVoidable`) or eligible for a partial refund (`isRefundable`)\n\n## What You Get\n\n- **`confidence`** — How reliable the quote is (`confirmed`, `estimated`, `heuristic`, `unknown`)\n- **`timestamp` / `expiresAt`** — When the quote was generated and, when present, when it stops being valid (UTC)\n- **`isRefundable` / `isVoidable`** — Quick eligibility flags\n- **`refund` / `penalty`** — Aggregate amounts with margin applied. `refund` is the potential maximum the airline may refund — not a granted/guaranteed amount\n- **`penalties[]`** — Itemised penalty breakdown when available\n- **`tickets[]`** — Per-ticket detail when available\n- **`destination`** — Where refunded money goes (`original_payment`, `agency_deposit`, `voucher`, etc.)\n- **`vouchers[]`** — Airline travel vouchers / credit-shells when `destination` is `voucher`; omitted when absent. Distinct from LiteAPI discount `voucherCode` on prebook\n\n## Quote validity\n\nWhen present, `expiresAt` is the time until which the quote is valid. This is usually about 10 minutes after `timestamp`, and earlier when the airline's own deadline comes first, so read the value from the response instead of assuming a fixed window. After `expiresAt`, request a new quote before showing amounts to the customer. `expiresAt` is not returned on every quote yet: when it is absent, request a new quote shortly before you show the amounts instead of reusing an earlier one.\n\nAn expired quote does not block cancellation. `POST /flights/bookings/{bookingId}/cancellations` checks with the airline at the time of the call, and the final amounts are the ones in its response and in the webhooks.\n\n## Concurrent cancellation\n\nIf a cancellation was already submitted and is still awaiting provider confirmation, this endpoint returns **HTTP 409** with code `49007` (`CONCURRENT_OPERATION`). A new quote is not available until that cancellation completes or fails.\n\n## Refund amount caveat\n\nThe `refund` amount on a cancellation quote is the **potential maximum** the airline may refund if cancellation proceeds under the quoted conditions. It is an estimate for decision-making only and is **not granted** — the final refund (if any) is determined when cancellation completes and may be lower or zero. The refund may arrive asynchronously once the airline determines the final amount.\n\n## Key Features\n\n- **Non-destructive** — Does not cancel the booking; safe to call before user confirmation\n- **Margin-applied pricing** — All amounts (including voucher `pricing.display`) reflect the same margin applied at booking time\n- **Booking currency** — Every amount, including `tickets[]` and `penalties[]` lines, is returned in the booking currency. Amounts the airline quotes in another currency are converted at the rate implied by the quote itself, or at the current exchange rate when the quote does not price them in the booking currency\n\n## Quick Start\n\nProvide the `bookingId` from `POST /flights/bookings` in the URL path. Every call hits the upstream provider — do not place this on a hot polling loop.",
+   "description": "## Overview\n\nReturns refund eligibility, estimated refund amounts, and penalty details for a booking **without actually cancelling it**. Use this before calling `POST /flights/bookings/{bookingId}/cancellations` to understand the financial impact of cancellation.\n\n## When to Use\n\n- **Pre-cancellation review** — Show the customer the potential maximum refund (not guaranteed) before they confirm cancellation\n- **Refund estimation** — Display potential maximum refund and penalty amounts in the booking management UI (refund is not granted until cancel completes)\n- **Eligibility check** — Determine whether the booking is within the void window (`isVoidable`) or eligible for a partial refund (`isRefundable`)\n\n## What You Get\n\n- **`confidence`** — How reliable the quote is (`confirmed`, `estimated`, `heuristic`, `unknown`)\n- **`timestamp` / `expiresAt`** — When the quote was generated and, when present, when it stops being valid (UTC)\n- **`isRefundable` / `isVoidable`** — Quick eligibility flags\n- **`refund` / `penalty`** — Aggregate amounts with margin applied. `refund` is the potential maximum the airline may refund — not a granted/guaranteed amount\n- **`penalties[]`** — Itemised penalty breakdown when available\n- **`tickets[]`** — Per-ticket detail when available\n- **`destination`** — Where refunded money goes (`original_payment`, `agency_deposit`, `voucher`, etc.)\n- **`vouchers[]`** — Airline travel vouchers / credit-shells when `destination` is `voucher`; omitted when absent. Distinct from AlyaTrip API discount `voucherCode` on prebook\n\n## Quote validity\n\nWhen present, `expiresAt` is the time until which the quote is valid. This is usually about 10 minutes after `timestamp`, and earlier when the airline's own deadline comes first, so read the value from the response instead of assuming a fixed window. After `expiresAt`, request a new quote before showing amounts to the customer. `expiresAt` is not returned on every quote yet: when it is absent, request a new quote shortly before you show the amounts instead of reusing an earlier one.\n\nAn expired quote does not block cancellation. `POST /flights/bookings/{bookingId}/cancellations` checks with the airline at the time of the call, and the final amounts are the ones in its response and in the webhooks.\n\n## Concurrent cancellation\n\nIf a cancellation was already submitted and is still awaiting provider confirmation, this endpoint returns **HTTP 409** with code `49007` (`CONCURRENT_OPERATION`). A new quote is not available until that cancellation completes or fails.\n\n## Refund amount caveat\n\nThe `refund` amount on a cancellation quote is the **potential maximum** the airline may refund if cancellation proceeds under the quoted conditions. It is an estimate for decision-making only and is **not granted** — the final refund (if any) is determined when cancellation completes and may be lower or zero. The refund may arrive asynchronously once the airline determines the final amount.\n\n## Key Features\n\n- **Non-destructive** — Does not cancel the booking; safe to call before user confirmation\n- **Margin-applied pricing** — All amounts (including voucher `pricing.display`) reflect the same margin applied at booking time\n- **Booking currency** — Every amount, including `tickets[]` and `penalties[]` lines, is returned in the booking currency. Amounts the airline quotes in another currency are converted at the rate implied by the quote itself, or at the current exchange rate when the quote does not price them in the booking currency\n\n## Quick Start\n\nProvide the `bookingId` from `POST /flights/bookings` in the URL path. Every call hits the upstream provider — do not place this on a hot polling loop.",
    "tags": [
     "Flight Bookings"
    ],
@@ -7057,7 +7057,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/flights/bookings/{bookingId}/cancellations\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/flights/bookings/{bookingId}/cancellations\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -7125,7 +7125,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/flights/bookings/{bookingId}/services?forceRefresh=YOUR_VALUE&includeServicesHistory=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/flights/bookings/{bookingId}/services?forceRefresh=YOUR_VALUE&includeServicesHistory=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -7188,7 +7188,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X GET \"https://api.liteapi.travel/v3.0/flights/prebooks/{prebookId}?includeCreditBalance=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X GET \"https://api.AlyaTrip API.travel/v3.0/flights/prebooks/{prebookId}?includeCreditBalance=YOUR_VALUE\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -7291,7 +7291,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/flights/booking-links\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"market\": \"US\",\n  \"parameters\": {},\n  \"segments\": []\n}'"
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/flights/booking-links\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"market\": \"US\",\n  \"parameters\": {},\n  \"segments\": []\n}'"
     }
    ],
    "deprecated": false
@@ -7303,7 +7303,7 @@
    "method": "POST",
    "path": "/flights/bookings",
    "name": "2. Complete a booking",
-   "description": "## Overview\n\nComplete a flight reservation by confirming a prebook and processing payment. This is the final step in the booking flow.\n\n## When to Use\n\n- **Final booking confirmation** - Convert a prebook into a confirmed booking\n- **Payment completion** - Confirm with Stripe (`TRANSACTION_ID`), bill an enabled **credit line** (`CREDIT`), pay with a **credit card** (`CREDIT_CARD` via the secure endpoint), take a card now and have it **charged before departure** (`CREDIT_CARD_SCHEDULED`), or charge the **card stored on your account** (`ACC_CREDIT_CARD`)\n- **After service selection** - Book after optionally attaching seats or baggage via the services endpoint\n\n## What You Get\n\n- **Confirmed booking** with a unique booking ID\n- **Payment confirmation** with transaction details\n- **Full itinerary** including all segments and passenger assignments\n- **Provider confirmation** reference number\n\n## Key Features\n\n- **Idempotent**: Returns the existing booking (HTTP 200 + `data[0].message`) if one already exists for the given `prebookId`. Transient book failures are retried in place without exposing a terminal failure status. Concurrent duplicate requests while a book is in progress return HTTP 409 (`45035`).\n- **Payments**: Stripe uses `transactionId` from prebook or attach-services after SDK confirmation; credit line uses `CREDIT` with server-side eligibility checks; `CREDIT_CARD` charges the provided card immediately — send card details in `billingInfo` via `https://pci-book.liteapi.travel` (contact the team to enable this on your API key); `CREDIT_CARD_SCHEDULED` takes the same `billingInfo` but charges the card later (see *Paying later* below); `ACC_CREDIT_CARD` charges the card saved on your account immediately, with no card details in the request (in sandbox it simulates the booking without a charge)\n- **Provider confirmation**: Finalizes the reservation on the provider side\n\n## Quick Start\n\n**Required fields**: `prebookId` (from `POST /flights/prebooks`), `payment` with `method` and, for Stripe, `transactionId`\n\n**Tip**: If you used `POST /flights/prebooks/{prebookId}/services` to attach ancillary services, use the new `transactionId` from that response, not the original prebook `transactionId`.\n\n## Paying later with `CREDIT_CARD_SCHEDULED`\n\nThe booking is confirmed and ticketed without charging the card. The card is not verified with the bank at booking; only the format of the card details is checked.\n\n- **When the card is charged**: 24 hours before the first departure. The exact time is returned as `paymentScheduledAt` on the prebook, book and booking responses. Departure times are local to the airport and the schedule does not apply the airport's UTC offset, so the charge can fall some hours earlier or later than exactly 24 hours before take-off; rely on `paymentScheduledAt`.\n- **Departure in less than 24 hours**: the card is charged when you book, exactly like `CREDIT_CARD`, and a declined card fails the booking. The prebook then lists the method without `paymentScheduledAt`.\n- **Availability**: listed in the prebook `paymentTypes` when the feature is enabled on your API key, there is an amount to charge and the departure is within 20 months. The card must not expire before the departure date.\n- **Amount**: the booking price minus any voucher, the amount `CREDIT_CARD` would charge. A voucher that covers the whole price leaves nothing to charge.\n- **Cancelling before the charge**: when the cancellation refunds the booking in full, the card is never charged. When part of the price is not refundable (an airline penalty or a non-refundable fee), the card is charged in full at cancellation and the refundable part is returned right away, so the traveller pays only what is not refundable. A booking that was never ticketed is not charged.\n- **Seats and bags after ticketing** can be added once the card has been charged.\n\n## Vouchers\n\nA voucher applied at prebook (or attach-services) is checked again when you book, before anything is charged or booked. The booking is refused with HTTP 400, and nothing is charged, when since then the voucher was deactivated or deleted (`45088`), its validity period no longer includes the booking time (`45089`), its discount was changed so that it no longer gives the amount applied, or its minimum spend was raised above the price (`45090`), its usage limit was reached by other bookings (`45091`), or its remaining budget no longer covers the amount applied (`45092`). The amount applied is never changed at book: prebook again to apply the voucher as it is now. With `TRANSACTION_ID`, an authorised and not yet captured card payment of the prebook's latest `transactionId` is cancelled when the booking is refused for its voucher, so the guest's card hold is released. A booking retried in place after its voucher was already charged is not checked again.",
+   "description": "## Overview\n\nComplete a flight reservation by confirming a prebook and processing payment. This is the final step in the booking flow.\n\n## When to Use\n\n- **Final booking confirmation** - Convert a prebook into a confirmed booking\n- **Payment completion** - Confirm with Stripe (`TRANSACTION_ID`), bill an enabled **credit line** (`CREDIT`), pay with a **credit card** (`CREDIT_CARD` via the secure endpoint), take a card now and have it **charged before departure** (`CREDIT_CARD_SCHEDULED`), or charge the **card stored on your account** (`ACC_CREDIT_CARD`)\n- **After service selection** - Book after optionally attaching seats or baggage via the services endpoint\n\n## What You Get\n\n- **Confirmed booking** with a unique booking ID\n- **Payment confirmation** with transaction details\n- **Full itinerary** including all segments and passenger assignments\n- **Provider confirmation** reference number\n\n## Key Features\n\n- **Idempotent**: Returns the existing booking (HTTP 200 + `data[0].message`) if one already exists for the given `prebookId`. Transient book failures are retried in place without exposing a terminal failure status. Concurrent duplicate requests while a book is in progress return HTTP 409 (`45035`).\n- **Payments**: Stripe uses `transactionId` from prebook or attach-services after SDK confirmation; credit line uses `CREDIT` with server-side eligibility checks; `CREDIT_CARD` charges the provided card immediately — send card details in `billingInfo` via `https://pci-book.AlyaTrip API.travel` (contact the team to enable this on your API key); `CREDIT_CARD_SCHEDULED` takes the same `billingInfo` but charges the card later (see *Paying later* below); `ACC_CREDIT_CARD` charges the card saved on your account immediately, with no card details in the request (in sandbox it simulates the booking without a charge)\n- **Provider confirmation**: Finalizes the reservation on the provider side\n\n## Quick Start\n\n**Required fields**: `prebookId` (from `POST /flights/prebooks`), `payment` with `method` and, for Stripe, `transactionId`\n\n**Tip**: If you used `POST /flights/prebooks/{prebookId}/services` to attach ancillary services, use the new `transactionId` from that response, not the original prebook `transactionId`.\n\n## Paying later with `CREDIT_CARD_SCHEDULED`\n\nThe booking is confirmed and ticketed without charging the card. The card is not verified with the bank at booking; only the format of the card details is checked.\n\n- **When the card is charged**: 24 hours before the first departure. The exact time is returned as `paymentScheduledAt` on the prebook, book and booking responses. Departure times are local to the airport and the schedule does not apply the airport's UTC offset, so the charge can fall some hours earlier or later than exactly 24 hours before take-off; rely on `paymentScheduledAt`.\n- **Departure in less than 24 hours**: the card is charged when you book, exactly like `CREDIT_CARD`, and a declined card fails the booking. The prebook then lists the method without `paymentScheduledAt`.\n- **Availability**: listed in the prebook `paymentTypes` when the feature is enabled on your API key, there is an amount to charge and the departure is within 20 months. The card must not expire before the departure date.\n- **Amount**: the booking price minus any voucher, the amount `CREDIT_CARD` would charge. A voucher that covers the whole price leaves nothing to charge.\n- **Cancelling before the charge**: when the cancellation refunds the booking in full, the card is never charged. When part of the price is not refundable (an airline penalty or a non-refundable fee), the card is charged in full at cancellation and the refundable part is returned right away, so the traveller pays only what is not refundable. A booking that was never ticketed is not charged.\n- **Seats and bags after ticketing** can be added once the card has been charged.\n\n## Vouchers\n\nA voucher applied at prebook (or attach-services) is checked again when you book, before anything is charged or booked. The booking is refused with HTTP 400, and nothing is charged, when since then the voucher was deactivated or deleted (`45088`), its validity period no longer includes the booking time (`45089`), its discount was changed so that it no longer gives the amount applied, or its minimum spend was raised above the price (`45090`), its usage limit was reached by other bookings (`45091`), or its remaining budget no longer covers the amount applied (`45092`). The amount applied is never changed at book: prebook again to apply the voucher as it is now. With `TRANSACTION_ID`, an authorised and not yet captured card payment of the prebook's latest `transactionId` is cancelled when the booking is refused for its voucher, so the guest's card hold is released. A booking retried in place after its voucher was already charged is not checked again.",
    "tags": [
     "Flight Bookings"
    ],
@@ -7369,7 +7369,7 @@
       "name": "sessionId",
       "type": "string",
       "required": false,
-      "description": "Optional journey session id. Send your own to group the calls of one journey: up to 64 visible ASCII characters without spaces (a value outside these limits is ignored, the call still succeeds). When omitted on rates, LiteAPI creates one and returns it. Every offer remembers the session of its search, so verify and prebook continue it when you do not resend it; on book, an omitted value inherits the session of the prebook.",
+      "description": "Optional journey session id. Send your own to group the calls of one journey: up to 64 visible ASCII characters without spaces (a value outside these limits is ignored, the call still succeeds). When omitted on rates, AlyaTrip API creates one and returns it. Every offer remembers the session of its search, so verify and prebook continue it when you do not resend it; on book, an omitted value inherits the session of the prebook.",
       "example": "session_01986070f5fbw6buvRsCtgSB9p4jSatL2DQtYVP2",
       "enum": null
      }
@@ -7422,7 +7422,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/flights/bookings\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"prebookId\": \"019d0674-834d-7db7-9c8b-93fe8e46e7b8\",\n  \"payment\": {},\n  \"customTags\": {\n    \"SOURCE\": \"EXAMPLE\",\n    \"TIER\": \"GOLD\"\n  },\n  \"clientReference\": \"e4d0f7cc-f900-4bd6-a996-251d3feac02a\",\n  \"metadata\": {\n    \"ip\": \"203.112.45.67\",\n    \"country\": \"FR\",\n    \"language\": \"fr-FR\",\n    \"platform\": \"Windows\",\n    \"device_id\": \"device-abc-789\",\n    \"user_agent\": \"Mozilla/5.0 (Windows NT 10.0; Win64; x64)\",\n    \"utm_medium\": \"organic\",\n    \"utm_source\": \"bing\",\n    \"utm_campaign\": \"spring_2026\"\n  },\n  \"sessionId\": \"session_01986070f5fbw6buvRsCtgSB9p4jSatL2DQtYVP2\"\n}'"
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/flights/bookings\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"prebookId\": \"019d0674-834d-7db7-9c8b-93fe8e46e7b8\",\n  \"payment\": {},\n  \"customTags\": {\n    \"SOURCE\": \"EXAMPLE\",\n    \"TIER\": \"GOLD\"\n  },\n  \"clientReference\": \"e4d0f7cc-f900-4bd6-a996-251d3feac02a\",\n  \"metadata\": {\n    \"ip\": \"203.112.45.67\",\n    \"country\": \"FR\",\n    \"language\": \"fr-FR\",\n    \"platform\": \"Windows\",\n    \"device_id\": \"device-abc-789\",\n    \"user_agent\": \"Mozilla/5.0 (Windows NT 10.0; Win64; x64)\",\n    \"utm_medium\": \"organic\",\n    \"utm_source\": \"bing\",\n    \"utm_campaign\": \"spring_2026\"\n  },\n  \"sessionId\": \"session_01986070f5fbw6buvRsCtgSB9p4jSatL2DQtYVP2\"\n}'"
     }
    ],
    "deprecated": false
@@ -7434,7 +7434,7 @@
    "method": "POST",
    "path": "/flights/bookings/{bookingId}/cancellations",
    "name": "Cancel a booking",
-   "description": "## Overview\n\n**Cancels a flight booking.** Submits cancellation for an existing booking and returns the cancellation outcome. Call `GET /flights/bookings/{bookingId}/cancellations` first to preview the financial impact without committing. A quote is not required for this call and its `expiresAt` is not checked: the cancellation is always verified with the airline when you call this endpoint.\n\nIf cancellation is accepted but not yet confirmed, this endpoint returns **HTTP 202** with `status: CONFIRMED` (the booking is unchanged until the airline finalizes). Retries while cancellation is still pending are idempotent. While cancellation is awaiting confirmation, a subsequent `GET /flights/bookings/{bookingId}` includes `cancelIntentAt` (timestamp of the cancel request). When cancellation completes, the response is **HTTP 200** with a final status of `CANCELLED` or `CANCELLED_WITH_CHARGES`. All asynchronous cancellation updates are delivered as webhook events — subscribe to flight booking webhooks to receive final confirmation and status changes.\n\n## When to Use\n\n- **Confirmed cancellation** — Cancel the booking with the airline after the cancel quote has been reviewed and agreed\n\n## What You Get\n\n- **`bookingId`** — The LiteAPI booking identifier\n- **`status`** — Current booking status: `CONFIRMED` while cancellation is awaiting airline confirmation (HTTP 202), or final `CANCELLED` / `CANCELLED_WITH_CHARGES` (HTTP 200)\n- **`cancellation_fee`** — Total cancellation penalty; often `0` on idempotent pending retries\n- **`refund_amount`** — Amount to be returned (if any)\n- **`currency`** — Currency of the fee and refund amounts\n- **`destination`** — Where refunded money goes (`original_payment`, `agency_deposit`, `voucher`, etc.)\n- **`vouchers[]`** — Airline travel vouchers when issued in lieu of cash; omitted when absent\n\n## Key Features\n\n- **Hotel-parity response** — Flat `data` object with `bookingId`, `status`, `cancellation_fee`, `refund_amount`, `currency`, plus optional `destination` / `vouchers`\n- **Pending cancel intent** — HTTP 202 when the airline accepts the cancel but has not confirmed it yet; booking stays `CONFIRMED` until cancellation is finalized, and `GET /flights/bookings/{bookingId}` returns `cancelIntentAt`\n- **Fee-based final status** — When cancellation completes (HTTP 200), the final `status` depends on `cancellation_fee`: if the fee is `0`, the booking is fully cancelled (`CANCELLED`); if the fee is greater than `0`, the booking is cancelled with charges retained (`CANCELLED_WITH_CHARGES`)\n\n## Quick Start\n\nProvide the `bookingId` from `POST /flights/bookings` in the URL path. No request body is required.",
+   "description": "## Overview\n\n**Cancels a flight booking.** Submits cancellation for an existing booking and returns the cancellation outcome. Call `GET /flights/bookings/{bookingId}/cancellations` first to preview the financial impact without committing. A quote is not required for this call and its `expiresAt` is not checked: the cancellation is always verified with the airline when you call this endpoint.\n\nIf cancellation is accepted but not yet confirmed, this endpoint returns **HTTP 202** with `status: CONFIRMED` (the booking is unchanged until the airline finalizes). Retries while cancellation is still pending are idempotent. While cancellation is awaiting confirmation, a subsequent `GET /flights/bookings/{bookingId}` includes `cancelIntentAt` (timestamp of the cancel request). When cancellation completes, the response is **HTTP 200** with a final status of `CANCELLED` or `CANCELLED_WITH_CHARGES`. All asynchronous cancellation updates are delivered as webhook events — subscribe to flight booking webhooks to receive final confirmation and status changes.\n\n## When to Use\n\n- **Confirmed cancellation** — Cancel the booking with the airline after the cancel quote has been reviewed and agreed\n\n## What You Get\n\n- **`bookingId`** — The AlyaTrip API booking identifier\n- **`status`** — Current booking status: `CONFIRMED` while cancellation is awaiting airline confirmation (HTTP 202), or final `CANCELLED` / `CANCELLED_WITH_CHARGES` (HTTP 200)\n- **`cancellation_fee`** — Total cancellation penalty; often `0` on idempotent pending retries\n- **`refund_amount`** — Amount to be returned (if any)\n- **`currency`** — Currency of the fee and refund amounts\n- **`destination`** — Where refunded money goes (`original_payment`, `agency_deposit`, `voucher`, etc.)\n- **`vouchers[]`** — Airline travel vouchers when issued in lieu of cash; omitted when absent\n\n## Key Features\n\n- **Hotel-parity response** — Flat `data` object with `bookingId`, `status`, `cancellation_fee`, `refund_amount`, `currency`, plus optional `destination` / `vouchers`\n- **Pending cancel intent** — HTTP 202 when the airline accepts the cancel but has not confirmed it yet; booking stays `CONFIRMED` until cancellation is finalized, and `GET /flights/bookings/{bookingId}` returns `cancelIntentAt`\n- **Fee-based final status** — When cancellation completes (HTTP 200), the final `status` depends on `cancellation_fee`: if the fee is `0`, the booking is fully cancelled (`CANCELLED`); if the fee is greater than `0`, the booking is cancelled with charges retained (`CANCELLED_WITH_CHARGES`)\n\n## Quick Start\n\nProvide the `bookingId` from `POST /flights/bookings` in the URL path. No request body is required.",
    "tags": [
     "Flight Bookings"
    ],
@@ -7488,7 +7488,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/flights/bookings/{bookingId}/cancellations\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/flights/bookings/{bookingId}/cancellations\" \\\n  -H \"X-API-Key: YOUR_API_KEY\""
     }
    ],
    "deprecated": false
@@ -7500,7 +7500,7 @@
    "method": "POST",
    "path": "/flights/bookings/{bookingId}/extra-charges/charges",
    "name": "Confirm extra charges on a booking",
-   "description": "## Overview\n\nConfirms a pending extra-charge batch created by `/extra-charges/precharges`. Captures the Stripe PaymentIntent, bills the credit line, charges the card stored on the booking's account (`ACC_CREDIT_CARD`; in sandbox mode, recorded without charging the card), or (MANUAL) records the lines as `awaiting_payment`, then appends the lines to the booking.\n\n## Access\n\nRequires Flights API access. Post-booking extra charges are not enabled by default — contact the LiteAPI support team to request access.\n\n## Idempotency\n\nIdempotent on `chargesId`, mirroring `POST /flights/bookings` prebookId replay:\n\n- **Already confirmed** — HTTP 200 with `data.message` and the persisted extras (no re-capture / no duplicate credit-line billing)\n- **Concurrent confirm** — HTTP 409 / `45035` while another confirm for the same `chargesId` holds the Redis lock; retry after the first completes\n\n## When to Use\n\n- After the customer confirmed the Stripe PaymentIntent (status `requires_capture` / `succeeded`), or immediately for `CREDIT` and `ACC_CREDIT_CARD`\n\n## Constraints\n\n- Body only needs `chargesId` + `payment` (charge lines are encoded in `chargesId`)\n- `payment.method` must match the method chosen at precharges (`TRANSACTION_ID`, `CREDIT`, `ACC_CREDIT_CARD` or `MANUAL`); ids minted before methods were recorded must use the booking's original payment\n- For Stripe, `payment.transactionId` must be the id returned by precharges",
+   "description": "## Overview\n\nConfirms a pending extra-charge batch created by `/extra-charges/precharges`. Captures the Stripe PaymentIntent, bills the credit line, charges the card stored on the booking's account (`ACC_CREDIT_CARD`; in sandbox mode, recorded without charging the card), or (MANUAL) records the lines as `awaiting_payment`, then appends the lines to the booking.\n\n## Access\n\nRequires Flights API access. Post-booking extra charges are not enabled by default — contact the AlyaTrip API support team to request access.\n\n## Idempotency\n\nIdempotent on `chargesId`, mirroring `POST /flights/bookings` prebookId replay:\n\n- **Already confirmed** — HTTP 200 with `data.message` and the persisted extras (no re-capture / no duplicate credit-line billing)\n- **Concurrent confirm** — HTTP 409 / `45035` while another confirm for the same `chargesId` holds the Redis lock; retry after the first completes\n\n## When to Use\n\n- After the customer confirmed the Stripe PaymentIntent (status `requires_capture` / `succeeded`), or immediately for `CREDIT` and `ACC_CREDIT_CARD`\n\n## Constraints\n\n- Body only needs `chargesId` + `payment` (charge lines are encoded in `chargesId`)\n- `payment.method` must match the method chosen at precharges (`TRANSACTION_ID`, `CREDIT`, `ACC_CREDIT_CARD` or `MANUAL`); ids minted before methods were recorded must use the booking's original payment\n- For Stripe, `payment.transactionId` must be the id returned by precharges",
    "tags": [
     "Flight Bookings"
    ],
@@ -7572,7 +7572,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/flights/bookings/{bookingId}/extra-charges/charges\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"chargesId\": \"g6x...\",\n  \"payment\": {}\n}'"
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/flights/bookings/{bookingId}/extra-charges/charges\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"chargesId\": \"g6x...\",\n  \"payment\": {}\n}'"
     }
    ],
    "deprecated": false
@@ -7584,7 +7584,7 @@
    "method": "POST",
    "path": "/flights/bookings/{bookingId}/extra-charges/precharges",
    "name": "Precharge extra charges on a booking",
-   "description": "## Overview\n\nCreates a pending post-booking extra-charge batch for an existing flight booking and returns an opaque `chargesId`. When the batch is paid with `TRANSACTION_ID`, also creates a PaymentIntent (`transactionId` + `secretKey`) when `usePaymentSdk` is true.\n\n## Payment methods\n\n- **Credit-line booking** — `CREDIT` (default) bills the credit line; `TRANSACTION_ID` creates a Stripe PaymentIntent so the passenger pays (requires `usePaymentSdk: true`)\n- **Stripe booking** — `TRANSACTION_ID` (requires `usePaymentSdk: true`)\n- **WL / CMI booking** — `MANUAL` (system admin / operations only): nothing is captured; support collects the payment outside LiteAPI and marks it paid with `PUT /extra-charges/charges`\n- **Card stored on your account** — `ACC_CREDIT_CARD` is also available on credit-line, Stripe and voucher-only bookings when the booking's account has a stored card. It is never the default; the batch is charged to that card on `/charges`. In sandbox mode, the charge is recorded without charging the card.\n\nThe chosen method is returned in `paymentTypes` and recorded in `chargesId`.\n\n## Access\n\nRequires Flights API access. Post-booking extra charges are not enabled by default — contact the LiteAPI support team to request access.\n\n## When to Use\n\n- Attach fees after confirmation (seat change, baggage, admin adjustment)\n- Obtain a Stripe client secret so the customer can confirm payment before `POST .../extra-charges/charges`\n\n## What You Get\n\n- **`chargesId`** — Opaque token required by `/extra-charges/charges` (do not re-send charge lines)\n- **`paymentTypes`** — The method chosen for this batch (`CREDIT`, `TRANSACTION_ID`, `ACC_CREDIT_CARD` or `MANUAL`)\n- **`transactionId` / `secretKey`** — Present when the batch is paid with `TRANSACTION_ID` and `usePaymentSdk` is true\n- Existing extras totals plus pending batch totals\n\n## Constraints\n\n- Booking status must be `CONFIRMED` or `PENDING_CONFIRMATION`\n- All lines in one request must share the same currency\n- Payment method on `/charges` must match the method chosen here",
+   "description": "## Overview\n\nCreates a pending post-booking extra-charge batch for an existing flight booking and returns an opaque `chargesId`. When the batch is paid with `TRANSACTION_ID`, also creates a PaymentIntent (`transactionId` + `secretKey`) when `usePaymentSdk` is true.\n\n## Payment methods\n\n- **Credit-line booking** — `CREDIT` (default) bills the credit line; `TRANSACTION_ID` creates a Stripe PaymentIntent so the passenger pays (requires `usePaymentSdk: true`)\n- **Stripe booking** — `TRANSACTION_ID` (requires `usePaymentSdk: true`)\n- **WL / CMI booking** — `MANUAL` (system admin / operations only): nothing is captured; support collects the payment outside AlyaTrip API and marks it paid with `PUT /extra-charges/charges`\n- **Card stored on your account** — `ACC_CREDIT_CARD` is also available on credit-line, Stripe and voucher-only bookings when the booking's account has a stored card. It is never the default; the batch is charged to that card on `/charges`. In sandbox mode, the charge is recorded without charging the card.\n\nThe chosen method is returned in `paymentTypes` and recorded in `chargesId`.\n\n## Access\n\nRequires Flights API access. Post-booking extra charges are not enabled by default — contact the AlyaTrip API support team to request access.\n\n## When to Use\n\n- Attach fees after confirmation (seat change, baggage, admin adjustment)\n- Obtain a Stripe client secret so the customer can confirm payment before `POST .../extra-charges/charges`\n\n## What You Get\n\n- **`chargesId`** — Opaque token required by `/extra-charges/charges` (do not re-send charge lines)\n- **`paymentTypes`** — The method chosen for this batch (`CREDIT`, `TRANSACTION_ID`, `ACC_CREDIT_CARD` or `MANUAL`)\n- **`transactionId` / `secretKey`** — Present when the batch is paid with `TRANSACTION_ID` and `usePaymentSdk` is true\n- Existing extras totals plus pending batch totals\n\n## Constraints\n\n- Booking status must be `CONFIRMED` or `PENDING_CONFIRMATION`\n- All lines in one request must share the same currency\n- Payment method on `/charges` must match the method chosen here",
    "tags": [
     "Flight Bookings"
    ],
@@ -7669,7 +7669,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/flights/bookings/{bookingId}/extra-charges/precharges\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"charges\": [],\n  \"usePaymentSdk\": true,\n  \"paymentMethod\": \"TRANSACTION_ID\"\n}'"
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/flights/bookings/{bookingId}/extra-charges/precharges\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"charges\": [],\n  \"usePaymentSdk\": true,\n  \"paymentMethod\": \"TRANSACTION_ID\"\n}'"
     }
    ],
    "deprecated": false
@@ -7681,7 +7681,7 @@
    "method": "POST",
    "path": "/flights/bookings/{bookingId}/services",
    "name": "Select services on a ticketed booking",
-   "description": "## Overview\n\nSelects seats / bags to sell on a **ticketed** booking (status `CONFIRMED`, `canAddServicesAfterTicketing: true`) and prepares their payment. Nothing is sold yet: confirm with `POST /flights/bookings/{bookingId}/services/confirm`.\n\n## Payment\n\nThe services are paid with the booking's own method:\n\n- **Stripe bookings (`TRANSACTION_ID`)** - a new payment intent is created for `pendingTotal` (`transactionId`, `secretKey`). Confirm it with the Stripe SDK; it is captured only once the airline sells the services.\n- **Credit-line bookings (`CREDIT`)** - the credit line is checked now and billed after the sale.\n\nBookings paid otherwise (partner card, account card, third party) cannot buy services after ticketing.\n\n## Changing the selection\n\nCalling this endpoint again replaces the pending selection (its payment intent is cancelled). Send `selectedServices: []` to clear it.\n\n## Access\n\nNot enabled by default — contact the LiteAPI team. System admins and operations users (Connect dashboard) can act on any account's booking; the request then uses the booking owner's markups and payment settings.",
+   "description": "## Overview\n\nSelects seats / bags to sell on a **ticketed** booking (status `CONFIRMED`, `canAddServicesAfterTicketing: true`) and prepares their payment. Nothing is sold yet: confirm with `POST /flights/bookings/{bookingId}/services/confirm`.\n\n## Payment\n\nThe services are paid with the booking's own method:\n\n- **Stripe bookings (`TRANSACTION_ID`)** - a new payment intent is created for `pendingTotal` (`transactionId`, `secretKey`). Confirm it with the Stripe SDK; it is captured only once the airline sells the services.\n- **Credit-line bookings (`CREDIT`)** - the credit line is checked now and billed after the sale.\n\nBookings paid otherwise (partner card, account card, third party) cannot buy services after ticketing.\n\n## Changing the selection\n\nCalling this endpoint again replaces the pending selection (its payment intent is cancelled). Send `selectedServices: []` to clear it.\n\n## Access\n\nNot enabled by default — contact the AlyaTrip API team. System admins and operations users (Connect dashboard) can act on any account's booking; the request then uses the booking owner's markups and payment settings.",
    "tags": [
     "Flight Bookings"
    ],
@@ -7753,7 +7753,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/flights/bookings/{bookingId}/services\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"selectedServices\": []\n}'"
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/flights/bookings/{bookingId}/services\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"selectedServices\": []\n}'"
     }
    ],
    "deprecated": false
@@ -7843,7 +7843,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/flights/bookings/{bookingId}/services/confirm\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"batchId\": \"...\"\n}'"
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/flights/bookings/{bookingId}/services/confirm\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"batchId\": \"...\"\n}'"
     }
    ],
    "deprecated": false
@@ -7953,7 +7953,7 @@
       "name": "sessionId",
       "type": "string",
       "required": false,
-      "description": "Optional journey session id. Send your own to group the calls of one journey: up to 64 visible ASCII characters without spaces (a value outside these limits is ignored, the call still succeeds). When omitted on rates, LiteAPI creates one and returns it. Every offer remembers the session of its search, so verify and prebook continue it when you do not resend it; on book, an omitted value inherits the session of the prebook.",
+      "description": "Optional journey session id. Send your own to group the calls of one journey: up to 64 visible ASCII characters without spaces (a value outside these limits is ignored, the call still succeeds). When omitted on rates, AlyaTrip API creates one and returns it. Every offer remembers the session of its search, so verify and prebook continue it when you do not resend it; on book, an omitted value inherits the session of the prebook.",
       "example": "session_01986070f5fbw6buvRsCtgSB9p4jSatL2DQtYVP2",
       "enum": null
      }
@@ -8037,7 +8037,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/flights/prebooks\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"offerId\": \"h6NwaWTZJDAxOWQwNjZhLWNjMTktNzcyNi04ODM1LTEyMjFjNWRjN2UxNaJ0cMtAh471wo9cKaJtdctAJAAAAAAAAKNjdXKjVVNEo3VpZM0CeaJkZKoyMDI2LTA3LTAyonJkqjIwMjYtMDgtMDI=\",\n  \"usePaymentSdk\": true,\n  \"includeCreditBalance\": false,\n  \"payment\": {},\n  \"voucherCode\": \"...\",\n  \"travelPurpose\": \"BUSINESS\",\n  \"metadata\": {\n    \"ip\": \"203.112.45.67\",\n    \"country\": \"FR\",\n    \"language\": \"fr-FR\",\n    \"platform\": \"Windows\",\n    \"device_id\": \"device-abc-789\",\n    \"user_agent\": \"Mozilla/5.0 (Windows NT 10.0; Win64; x64)\",\n    \"utm_medium\": \"organic\",\n    \"utm_source\": \"bing\",\n    \"utm_campaign\": \"spring_2026\"\n  },\n  \"contact\": {},\n  \"passengers\": [],\n  \"sessionId\": \"session_01986070f5fbw6buvRsCtgSB9p4jSatL2DQtYVP2\"\n}'"
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/flights/prebooks\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"offerId\": \"h6NwaWTZJDAxOWQwNjZhLWNjMTktNzcyNi04ODM1LTEyMjFjNWRjN2UxNaJ0cMtAh471wo9cKaJtdctAJAAAAAAAAKNjdXKjVVNEo3VpZM0CeaJkZKoyMDI2LTA3LTAyonJkqjIwMjYtMDgtMDI=\",\n  \"usePaymentSdk\": true,\n  \"includeCreditBalance\": false,\n  \"payment\": {},\n  \"voucherCode\": \"...\",\n  \"travelPurpose\": \"BUSINESS\",\n  \"metadata\": {\n    \"ip\": \"203.112.45.67\",\n    \"country\": \"FR\",\n    \"language\": \"fr-FR\",\n    \"platform\": \"Windows\",\n    \"device_id\": \"device-abc-789\",\n    \"user_agent\": \"Mozilla/5.0 (Windows NT 10.0; Win64; x64)\",\n    \"utm_medium\": \"organic\",\n    \"utm_source\": \"bing\",\n    \"utm_campaign\": \"spring_2026\"\n  },\n  \"contact\": {},\n  \"passengers\": [],\n  \"sessionId\": \"session_01986070f5fbw6buvRsCtgSB9p4jSatL2DQtYVP2\"\n}'"
     }
    ],
    "deprecated": false
@@ -8117,7 +8117,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/flights/prebooks/{prebookId}/services\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"selectedServices\": [],\n  \"voucherCode\": \"...\"\n}'"
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/flights/prebooks/{prebookId}/services\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"selectedServices\": [],\n  \"voucherCode\": \"...\"\n}'"
     }
    ],
    "deprecated": false
@@ -8325,7 +8325,7 @@
       "name": "sessionId",
       "type": "string",
       "required": false,
-      "description": "Optional journey session id. Send your own to group the calls of one journey: up to 64 visible ASCII characters without spaces (a value outside these limits is ignored, the call still succeeds). When omitted on rates, LiteAPI creates one and returns it. Every offer remembers the session of its search, so verify and prebook continue it when you do not resend it; on book, an omitted value inherits the session of the prebook.",
+      "description": "Optional journey session id. Send your own to group the calls of one journey: up to 64 visible ASCII characters without spaces (a value outside these limits is ignored, the call still succeeds). When omitted on rates, AlyaTrip API creates one and returns it. Every offer remembers the session of its search, so verify and prebook continue it when you do not resend it; on book, an omitted value inherits the session of the prebook.",
       "example": "session_01986070f5fbw6buvRsCtgSB9p4jSatL2DQtYVP2",
       "enum": null
      }
@@ -8410,7 +8410,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/flights/rates\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"legs\": [\n    {\n      \"origin\": \"JFK\",\n      \"destination\": \"CDG\",\n      \"date\": \"2026-07-01\",\n      \"direction\": \"OUTBOUND\",\n      \"filters\": {\n        \"departureTimeAfter\": \"06:00\",\n        \"departureTimeBefore\": \"14:00\",\n        \"arrivalTimeAfter\": \"08:00\",\n        \"arrivalTimeBefore\": \"22:00\",\n        \"excludeConnectionAirports\": [\n          \"IST\",\n          \"DOH\"\n        ],\n        \"excludeOvernight\": false,\n        \"flightNumbers\": [\n          \"DE2017\",\n          \"DE4265\"\n        ],\n        \"flightNumbersMatch\": \"any\",\n        \"maxDuration\": 600,\n        \"maxStops\": 1\n      }\n    },\n    {\n      \"origin\": \"CDG\",\n      \"destination\": \"JFK\",\n      \"date\": \"2026-08-02\",\n      \"direction\": \"INBOUND\",\n      \"filters\": {\n        \"maxStops\": 1,\n        \"excludeOvernight\": true\n      }\n    }\n  ],\n  \"adults\": 1,\n  \"children\": 0,\n  \"infants\": 0,\n  \"childrenAges\": [\n    5,\n    11\n  ],\n  \"infantAges\": [\n    1\n  ],\n  \"cabinClass\": \"ECONOMY\",\n  \"currency\": \"USD\",\n  \"country\": \"US\",\n  \"margin\": {\n    \"rateSearch\": 10,\n    \"seats\": 5,\n    \"bags\": 5\n  },\n  \"filters\": {\n    \"departureTimeBefore\": \"14:00\",\n    \"arrivalTimeBefore\": \"18:00\",\n    \"excludeConnectionAirports\": [\n      \"IST\",\n      \"DOH\"\n    ],\n    \"excludeOvernight\": false,\n    \"flightNumbers\": [\n      \"DE2017\",\n      \"DE4265\"\n    ],\n    \"flightNumbersMatch\": \"any\",\n    \"maxDuration\": 600,\n    \"maxStops\": 1,\n    \"maxPrice\": 1500,\n    \"minPrice\": 200,\n    \"includesCarryOnBag\": false,\n    \"includesCheckedBag\": false,\n    \"changeableOnly\": false,\n    \"refundableOnly\": false,\n    \"preBookingSeatsAllowed\": false,\n    \"showCheapestOfferOnly\": false,\n    \"cabinClass\": \"BUSINESS\",\n    \"cabinClassMatch\": \"at_least\",\n    \"legDurations\": [\n      {\n        \"direction\": \"OUTBOUND\",\n        \"maxMinutes\": 600\n      },\n      {\n        \"direction\": \"INBOUND\",\n        \"maxMinutes\": 720\n      }\n    ]\n  },\n  \"sort\": {\n    \"sortBy\": \"price\",\n    \"sortOrder\": \"asc\"\n  },\n  \"sessionId\": \"session_01986070f5fbw6buvRsCtgSB9p4jSatL2DQtYVP2\"\n}'"
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/flights/rates\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"legs\": [\n    {\n      \"origin\": \"JFK\",\n      \"destination\": \"CDG\",\n      \"date\": \"2026-07-01\",\n      \"direction\": \"OUTBOUND\",\n      \"filters\": {\n        \"departureTimeAfter\": \"06:00\",\n        \"departureTimeBefore\": \"14:00\",\n        \"arrivalTimeAfter\": \"08:00\",\n        \"arrivalTimeBefore\": \"22:00\",\n        \"excludeConnectionAirports\": [\n          \"IST\",\n          \"DOH\"\n        ],\n        \"excludeOvernight\": false,\n        \"flightNumbers\": [\n          \"DE2017\",\n          \"DE4265\"\n        ],\n        \"flightNumbersMatch\": \"any\",\n        \"maxDuration\": 600,\n        \"maxStops\": 1\n      }\n    },\n    {\n      \"origin\": \"CDG\",\n      \"destination\": \"JFK\",\n      \"date\": \"2026-08-02\",\n      \"direction\": \"INBOUND\",\n      \"filters\": {\n        \"maxStops\": 1,\n        \"excludeOvernight\": true\n      }\n    }\n  ],\n  \"adults\": 1,\n  \"children\": 0,\n  \"infants\": 0,\n  \"childrenAges\": [\n    5,\n    11\n  ],\n  \"infantAges\": [\n    1\n  ],\n  \"cabinClass\": \"ECONOMY\",\n  \"currency\": \"USD\",\n  \"country\": \"US\",\n  \"margin\": {\n    \"rateSearch\": 10,\n    \"seats\": 5,\n    \"bags\": 5\n  },\n  \"filters\": {\n    \"departureTimeBefore\": \"14:00\",\n    \"arrivalTimeBefore\": \"18:00\",\n    \"excludeConnectionAirports\": [\n      \"IST\",\n      \"DOH\"\n    ],\n    \"excludeOvernight\": false,\n    \"flightNumbers\": [\n      \"DE2017\",\n      \"DE4265\"\n    ],\n    \"flightNumbersMatch\": \"any\",\n    \"maxDuration\": 600,\n    \"maxStops\": 1,\n    \"maxPrice\": 1500,\n    \"minPrice\": 200,\n    \"includesCarryOnBag\": false,\n    \"includesCheckedBag\": false,\n    \"changeableOnly\": false,\n    \"refundableOnly\": false,\n    \"preBookingSeatsAllowed\": false,\n    \"showCheapestOfferOnly\": false,\n    \"cabinClass\": \"BUSINESS\",\n    \"cabinClassMatch\": \"at_least\",\n    \"legDurations\": [\n      {\n        \"direction\": \"OUTBOUND\",\n        \"maxMinutes\": 600\n      },\n      {\n        \"direction\": \"INBOUND\",\n        \"maxMinutes\": 720\n      }\n    ]\n  },\n  \"sort\": {\n    \"sortBy\": \"price\",\n    \"sortOrder\": \"asc\"\n  },\n  \"sessionId\": \"session_01986070f5fbw6buvRsCtgSB9p4jSatL2DQtYVP2\"\n}'"
     }
    ],
    "deprecated": false
@@ -8422,7 +8422,7 @@
    "method": "POST",
    "path": "/flights/rates/matrix",
    "name": "Flexible-date price matrix (one-way or round-trip)",
-   "description": "## Overview\n\nSearch the cheapest fare for each departure (and, on round-trips, return) date combination across a grid of nearby dates — `±flexDays` around the dates in your request. Accepts the same `legs`-based body as `POST /flights/rates` plus optional `flexDays` (1–3, default 3).\n\n**Supported:** one-way (1 leg) or round-trip (2 legs) only. Multi-city (3+ legs) is not supported.\n\n**Date limit:** each leg `date` must not be more than 11 months from today. Matrix search rejects out-of-range dates with HTTP 400.\n\n**Not supported:** top-level `origin`, `destination`, `departureDate`, or `returnDate` — use `legs` only.\n\n## Access\n\nRequires Flights API access and matrix enablement on your account. Matrix search is not enabled by default — contact the LiteAPI support team to request access.\n\n## When to Use\n\n- **Flexible-date calendars** — price heatmap when the traveller can shift dates\n- **Cheap-date discovery** — find the lowest fare in a ±N day window before a full `/flights/rates` search\n- **Round-trip date pairing** — compare outbound × return combinations on one grid\n- **Progressive UI** — stream cells over SSE as each underlying search completes\n\n## What You Get\n\n- **`cells`** — one entry per valid date combination, sorted by `(outboundOffset, returnOffset)`\n- **`cheapest`** — globally lowest-priced cell (null when nothing was priced)\n- **`currency`** — currency of the global cheapest cell\n- **`baseOutboundDate`** / **`baseReturnDate`** — the originally requested dates\n- **`flexDays`**, **`roundTrip`** — grid metadata\n- Per-cell **`price`**, **`currency`**, date offsets, and whether the underlying search was **`cached`** or **`success`**\n- **Margined prices** — cell `price`, `cheapest`, and `currency` include the authenticated user's rate-search margin (same as `/flights/rates`)\n\n## Key Features\n\n- Probes `±flexDays` (1–3) around requested departure and return dates\n- Each underlying date pair uses normal provider caching — a later `POST /flights/rates` for a matrix date is served from warm cache\n- **SSE:** send header `Accept: text/event-stream` for incremental events: `matrix-start` (grid skeleton), `matrix-chunk` (one priced cell), `matrix-complete` (full sorted grid + cheapest)\n- Same global `filters`, `sort`, and `options` as `/flights/rates` where applicable\n\n## Quick Start\n\n**Required:** `legs` (1 leg for one-way or 2 for round-trip, each with `origin`, `destination`, `date`), `adults` (≥ 1), `currency`\n\n**Optional:** `flexDays` (1–3, default 3), `country`, passenger counts, `filters`, `sort`\n\n**Round-trip:** two legs — outbound then return with optional `direction` `OUTBOUND` / `INBOUND`. **One-way:** one leg.\n\nAfter choosing a date pair from the matrix, call `POST /flights/rates` with `legs` set to those dates for full offer details.",
+   "description": "## Overview\n\nSearch the cheapest fare for each departure (and, on round-trips, return) date combination across a grid of nearby dates — `±flexDays` around the dates in your request. Accepts the same `legs`-based body as `POST /flights/rates` plus optional `flexDays` (1–3, default 3).\n\n**Supported:** one-way (1 leg) or round-trip (2 legs) only. Multi-city (3+ legs) is not supported.\n\n**Date limit:** each leg `date` must not be more than 11 months from today. Matrix search rejects out-of-range dates with HTTP 400.\n\n**Not supported:** top-level `origin`, `destination`, `departureDate`, or `returnDate` — use `legs` only.\n\n## Access\n\nRequires Flights API access and matrix enablement on your account. Matrix search is not enabled by default — contact the AlyaTrip API support team to request access.\n\n## When to Use\n\n- **Flexible-date calendars** — price heatmap when the traveller can shift dates\n- **Cheap-date discovery** — find the lowest fare in a ±N day window before a full `/flights/rates` search\n- **Round-trip date pairing** — compare outbound × return combinations on one grid\n- **Progressive UI** — stream cells over SSE as each underlying search completes\n\n## What You Get\n\n- **`cells`** — one entry per valid date combination, sorted by `(outboundOffset, returnOffset)`\n- **`cheapest`** — globally lowest-priced cell (null when nothing was priced)\n- **`currency`** — currency of the global cheapest cell\n- **`baseOutboundDate`** / **`baseReturnDate`** — the originally requested dates\n- **`flexDays`**, **`roundTrip`** — grid metadata\n- Per-cell **`price`**, **`currency`**, date offsets, and whether the underlying search was **`cached`** or **`success`**\n- **Margined prices** — cell `price`, `cheapest`, and `currency` include the authenticated user's rate-search margin (same as `/flights/rates`)\n\n## Key Features\n\n- Probes `±flexDays` (1–3) around requested departure and return dates\n- Each underlying date pair uses normal provider caching — a later `POST /flights/rates` for a matrix date is served from warm cache\n- **SSE:** send header `Accept: text/event-stream` for incremental events: `matrix-start` (grid skeleton), `matrix-chunk` (one priced cell), `matrix-complete` (full sorted grid + cheapest)\n- Same global `filters`, `sort`, and `options` as `/flights/rates` where applicable\n\n## Quick Start\n\n**Required:** `legs` (1 leg for one-way or 2 for round-trip, each with `origin`, `destination`, `date`), `adults` (≥ 1), `currency`\n\n**Optional:** `flexDays` (1–3, default 3), `country`, passenger counts, `filters`, `sort`\n\n**Round-trip:** two legs — outbound then return with optional `direction` `OUTBOUND` / `INBOUND`. **One-way:** one leg.\n\nAfter choosing a date pair from the matrix, call `POST /flights/rates` with `legs` set to those dates for full offer details.",
    "tags": [
     "Flight Search"
    ],
@@ -8537,7 +8537,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/flights/rates/matrix\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"legs\": [\n    {\n      \"origin\": \"LON\",\n      \"destination\": \"PAR\",\n      \"date\": \"2026-08-26\",\n      \"direction\": \"OUTBOUND\"\n    }\n  ],\n  \"adults\": 1,\n  \"children\": 0,\n  \"infants\": 0,\n  \"currency\": \"EUR\",\n  \"country\": \"us\",\n  \"margin\": {\n    \"rateSearch\": 10\n  },\n  \"flexDays\": 3\n}'"
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/flights/rates/matrix\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"legs\": [\n    {\n      \"origin\": \"LON\",\n      \"destination\": \"PAR\",\n      \"date\": \"2026-08-26\",\n      \"direction\": \"OUTBOUND\"\n    }\n  ],\n  \"adults\": 1,\n  \"children\": 0,\n  \"infants\": 0,\n  \"currency\": \"EUR\",\n  \"country\": \"us\",\n  \"margin\": {\n    \"rateSearch\": 10\n  },\n  \"flexDays\": 3\n}'"
     }
    ],
    "deprecated": false
@@ -8570,7 +8570,7 @@
       "name": "sessionId",
       "type": "string",
       "required": false,
-      "description": "Optional journey session id. Send your own to group the calls of one journey: up to 64 visible ASCII characters without spaces (a value outside these limits is ignored, the call still succeeds). When omitted on rates, LiteAPI creates one and returns it. Every offer remembers the session of its search, so verify and prebook continue it when you do not resend it; on book, an omitted value inherits the session of the prebook.",
+      "description": "Optional journey session id. Send your own to group the calls of one journey: up to 64 visible ASCII characters without spaces (a value outside these limits is ignored, the call still succeeds). When omitted on rates, AlyaTrip API creates one and returns it. Every offer remembers the session of its search, so verify and prebook continue it when you do not resend it; on book, an omitted value inherits the session of the prebook.",
       "example": "session_01986070f5fbw6buvRsCtgSB9p4jSatL2DQtYVP2",
       "enum": null
      },
@@ -8621,7 +8621,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X POST \"https://api.liteapi.travel/v3.0/flights/verify\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"offerId\": \"...\",\n  \"sessionId\": \"session_01986070f5fbw6buvRsCtgSB9p4jSatL2DQtYVP2\",\n  \"options\": {}\n}'"
+     "code": "curl -X POST \"https://api.AlyaTrip API.travel/v3.0/flights/verify\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"offerId\": \"...\",\n  \"sessionId\": \"session_01986070f5fbw6buvRsCtgSB9p4jSatL2DQtYVP2\",\n  \"options\": {}\n}'"
     }
    ],
    "deprecated": false
@@ -8633,7 +8633,7 @@
    "method": "PUT",
    "path": "/flights/bookings/{bookingId}/extra-charges/charges",
    "name": "Mark manual extra charges as paid",
-   "description": "## Overview\n\nRecords that a `MANUAL` extra-charge batch (WL / CMI booking) was paid outside LiteAPI. Sets `status: paid`, `paymentReference` and `paidAt` on every `awaiting_payment` line of the batch. `extraChargesTotal` does not change.\n\n## Access\n\nSystem admins and users with the `operations` role only.\n\n## Idempotency\n\nA batch that is already paid returns HTTP 200 with `data.message` and the existing lines (the stored reference is kept).",
+   "description": "## Overview\n\nRecords that a `MANUAL` extra-charge batch (WL / CMI booking) was paid outside AlyaTrip API. Sets `status: paid`, `paymentReference` and `paidAt` on every `awaiting_payment` line of the batch. `extraChargesTotal` does not change.\n\n## Access\n\nSystem admins and users with the `operations` role only.\n\n## Idempotency\n\nA batch that is already paid returns HTTP 200 with `data.message` and the existing lines (the stored reference is kept).",
    "tags": [
     "Flight Bookings"
    ],
@@ -8704,7 +8704,7 @@
     {
      "lang": "bash",
      "label": "cURL",
-     "code": "curl -X PUT \"https://api.liteapi.travel/v3.0/flights/bookings/{bookingId}/extra-charges/charges\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"chargesId\": \"g6x...\",\n  \"reference\": \"CMI-2026-000123\"\n}'"
+     "code": "curl -X PUT \"https://api.AlyaTrip API.travel/v3.0/flights/bookings/{bookingId}/extra-charges/charges\" \\\n  -H \"X-API-Key: YOUR_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n  \"chargesId\": \"g6x...\",\n  \"reference\": \"CMI-2026-000123\"\n}'"
     }
    ],
    "deprecated": false

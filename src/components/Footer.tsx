@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { TOTAL_ENDPOINTS, groups } from "@/lib/catalog";
 import { TOTAL_DOC_PAGES } from "@/lib/docs-data";
+import { BRAND } from "@/lib/brand";
 
 export default function Footer() {
   return (
@@ -9,49 +10,61 @@ export default function Footer() {
         <div className="grid gap-10 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
           <div>
             <div className="flex items-center gap-2.5">
-              <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-nc-900 text-sm font-bold text-white">
-                N
+              <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-[#d59b4c] to-[#c2812f] text-sm font-bold text-ink-950">
+                {BRAND.mark}
               </span>
               <span className="text-[15px] font-semibold tracking-tight text-ink-900">
-                Nuitee Connect
+                {BRAND.product}
               </span>
             </div>
             <p className="mt-3 max-w-xs text-sm leading-relaxed text-ink-500">
-              Documentation, SDKs and integration guides for building with the
-              Nuitee Connect hotel, flight and experience APIs.
+              Documentation, SDKs et guides d’intégration — {BRAND.connector} ×{" "}
+              {BRAND.partner}. Hôtels, vols, voyages & Omra.
+            </p>
+            <p className="mt-3 text-[12.5px] leading-relaxed text-ink-500">
+              {BRAND.address}
+              <br />
+              <a href={BRAND.phoneHref} className="hover:text-amber-800">
+                {BRAND.phone}
+              </a>
+              {" · "}
+              <a href={BRAND.emailHref} className="hover:text-amber-800">
+                {BRAND.email}
+              </a>
             </p>
             <p className="mt-4 font-mono text-[11px] text-ink-400">
-              {TOTAL_DOC_PAGES} doc pages · {TOTAL_ENDPOINTS} endpoints ·{" "}
-              {groups.length} API groups
+              {TOTAL_DOC_PAGES} pages · {TOTAL_ENDPOINTS} endpoints · {groups.length} groupes API
             </p>
           </div>
 
           <FooterCol
-            title="Products"
+            title="Produits"
             links={[
               { label: "Hotel API", href: "/docs/search" },
               { label: "Flights API", href: "/docs/flights" },
               { label: "Experiences API", href: "/docs/experiences" },
-              { label: "Hotel content", href: "/guides/hotel-content" },
+              { label: "Contenu hôtel", href: "/guides/hotel-content" },
             ]}
           />
           <FooterCol
-            title="Resources"
+            title="Ressources"
             links={[
               { label: "Documentation", href: "/doc" },
-              { label: "API Reference", href: "/docs" },
+              { label: "Référence API", href: "/docs" },
               { label: "SDKs", href: "/sdks" },
-              { label: "Download", href: "/downloads" },
-              { label: "Code recipes", href: "/guides/recipes" },
+              { label: "Téléchargements", href: "/downloads" },
+              { label: "Recettes code", href: "/guides/recipes" },
             ]}
           />
           <FooterCol
-            title="External"
+            title="Liens"
             links={[
-              { label: "Official docs", href: "https://docs.nuitee.com" },
-              { label: "API status", href: "https://docs.nuitee.com" },
-              { label: "Dashboard", href: "https://docs.nuitee.com" },
-              { label: "Postman collection", href: "/downloads" },
+              { label: "Desk agence", href: BRAND.dashboard },
+              { label: "alyatrip.com", href: BRAND.web },
+              { label: "HotelDZ Tech", href: BRAND.hoteldz },
+              { label: "GitHub docs", href: BRAND.github },
+              { label: "GitHub booking", href: BRAND.githubBooking },
+              { label: "Postman", href: "/downloads" },
             ]}
             external
           />
@@ -59,9 +72,9 @@ export default function Footer() {
 
         <div className="mt-10 flex flex-col gap-3 border-t border-ink-200 pt-6 text-[12px] text-ink-400 sm:flex-row sm:items-center sm:justify-between">
           <p>
-            Built from the official Nuitee Connect OpenAPI 3.0 specifications.
+            {BRAND.legal} · Docs {BRAND.productShort} × {BRAND.partner}
           </p>
-          <p className="font-mono">api.liteapi.travel/v3.0</p>
+          <p className="font-mono">{BRAND.apiHostLabel}</p>
         </div>
       </div>
     </footer>
@@ -83,20 +96,17 @@ function FooterCol({
       <ul className="mt-3 flex flex-col gap-2">
         {links.map((l) => (
           <li key={l.label}>
-            {external ? (
+            {external || l.href.startsWith("http") ? (
               <a
                 href={l.href}
-                target="_blank"
-                rel="noreferrer"
-                className="text-sm text-ink-500 transition hover:text-nc-700"
+                target={l.href.startsWith("http") ? "_blank" : undefined}
+                rel={l.href.startsWith("http") ? "noreferrer" : undefined}
+                className="text-sm text-ink-500 transition hover:text-amber-800"
               >
                 {l.label}
               </a>
             ) : (
-              <Link
-                href={l.href}
-                className="text-sm text-ink-500 transition hover:text-nc-700"
-              >
+              <Link href={l.href} className="text-sm text-ink-500 transition hover:text-amber-800">
                 {l.label}
               </Link>
             )}

@@ -24,7 +24,7 @@
 
 import { randomUUID } from "node:crypto";
 import { prisma } from "@/lib/prisma";
-import { NuiteeApiError } from "@/lib/nuitee/client";
+import { NuiteeApiError } from "@/lib/AlyaTrip/client";
 import type { Product } from "@/generated/prisma/enums";
 
 export interface CheckoutContext {
@@ -125,7 +125,7 @@ export async function logCall(params: {
 }
 
 /**
- * Classifies a Nuitee error into a decision for the caller.
+ * Classifies a AlyaTrip error into a decision for the caller.
  *
  * - 409 → the prebook is already being booked: do NOT retry, do NOT refund.
  *         Poll for the result instead.

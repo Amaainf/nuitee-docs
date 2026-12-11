@@ -44,7 +44,7 @@ export default function DocBlock({ block }: Props) {
   return (
     <div
       className="my-6"
-      // The markup comes from the official Nuitee Connect documentation and
+      // The markup comes from the official Alya Dev Trip documentation and
       // is embedded verbatim so the illustrations match the source.
       dangerouslySetInnerHTML={{ __html: block.html }}
     />

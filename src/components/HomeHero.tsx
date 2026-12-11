@@ -112,28 +112,28 @@ export default function HomeHero() {
         className="absolute -top-40 left-1/2 h-[480px] w-[900px] -translate-x-1/2 rounded-full opacity-[0.22] blur-3xl"
         style={{
           background:
-            "radial-gradient(closest-side, #806cfa, transparent 70%)",
+            "radial-gradient(closest-side, #c2812f, transparent 70%)",
         }}
       />
 
       <div className="relative mx-auto max-w-[1100px] px-4 pt-16 pb-14 sm:px-6 sm:pt-24 sm:pb-20">
         <div className="mx-auto max-w-3xl text-center">
-          <span className="inline-flex items-center gap-2 rounded-full border border-nc-200 bg-nc-50/80 px-3 py-1 text-[12px] font-medium text-nc-700">
-            <span className="h-1.5 w-1.5 rounded-full bg-nc-500" />
-            Nuitee Connect v3 · REST API
+          <span className="inline-flex items-center gap-2 rounded-full border border-amber-200 bg-amber-50/80 px-3 py-1 text-[12px] font-medium text-amber-900">
+            <span className="h-1.5 w-1.5 rounded-full bg-amber-600" />
+            Alya Dev Trip × HotelDZ Tech · REST API
           </span>
 
           <h1 className="mt-6 text-[40px] leading-[1.08] font-bold tracking-tight text-ink-950 sm:text-[56px]">
             Build with{" "}
-            <span className="bg-gradient-to-r from-nc-600 to-nc-400 bg-clip-text text-transparent">
-              Nuitee Connect
+            <span className="bg-gradient-to-r from-[#a56623] to-[#d59b4c] bg-clip-text text-transparent">
+              Alya Dev Trip
             </span>
           </h1>
 
           <p className="mx-auto mt-5 max-w-2xl text-[17px] leading-relaxed text-ink-500">
-            Documentation, SDKs, and integration guides for building with
-            Nuitee Connect. Search hotels, flights and experiences, then confirm
-            live bookings — all from one REST API.
+            Documentation, SDKs et guides pour intégrer AlyaTrip — hôtels, vols
+            et expériences. Search → prebook → book, comptes sandbox & production,
+            partenaires OTAs et GDS Amadeus · Sabre.
           </p>
 
           {/* Search */}
@@ -220,7 +220,7 @@ export default function HomeHero() {
 
           <p className="mt-6 font-mono text-[12px] text-ink-400">
             <span className="text-ink-500">Base URL</span>{" "}
-            https://api.liteapi.travel/v3.0
+            https://api.AlyaTrip API.travel/v3.0
           </p>
         </div>
 

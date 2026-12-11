@@ -6,14 +6,14 @@ import HighlightedCode from "@/components/HighlightedCode";
 export const metadata: Metadata = {
   title: "Code recipes",
   description:
-    "Ready-to-use code snippets and step-by-step guides for common Nuitee Connect integration use cases.",
+    "Ready-to-use code snippets and step-by-step guides for common Alya Dev Trip integration use cases.",
 };
 
-const SEARCH_NODE = `const liteApi = require('liteapi-node-sdk')(process.env.NUITEE_API_KEY);
+const SEARCH_NODE = `const AlyaTrip API = require('AlyaTrip API-node-sdk')(process.env.NUITEE_API_KEY);
 
 async function main() {
   // 1. Resolve hotels in the destination
-  const hotelsResponse = await liteApi.getHotels({
+  const hotelsResponse = await AlyaTrip API.getHotels({
     countryCode: 'IT',
     cityName: 'Rome',
     limit: 100,
@@ -23,7 +23,7 @@ async function main() {
   if (!hotels?.length) throw new Error('No hotels found');
 
   // 2. Request live rates for those hotels
-  const ratesResponse = await liteApi.getFullRates({
+  const ratesResponse = await AlyaTrip API.getFullRates({
     hotelIds: hotels.map((h) => h.id),
     checkin: '2026-04-15',
     checkout: '2026-04-18',
@@ -38,10 +38,10 @@ async function main() {
 
 main().catch(console.error);`;
 
-const SEARCH_PYTHON = `from liteapi import LiteApi
+const SEARCH_PYTHON = `from AlyaTrip API import AlyaTrip API
 from datetime import datetime, timedelta
 
-api = LiteApi(api_key)
+api = AlyaTrip API(api_key)
 
 # 1. Fetch a list of hotels in the destination
 hotels_response = api.get_hotels(
@@ -69,14 +69,14 @@ rates_response = api.get_full_rates({
 print(rates_response)`;
 
 const BOOK_NODE = `// Step 1 — PREBOOK: validate the offer and get a prebookId
-const prebook = await liteApi.prebookRate({
+const prebook = await AlyaTrip API.prebookRate({
   offerId: 'offer_8fj2k9',
   usePaymentSdk: true,
 });
 const prebookId = prebook.prebookId;
 
 // Step 2 — BOOK: confirm the reservation
-const booking = await liteApi.bookRate({
+const booking = await AlyaTrip API.bookRate({
   prebookId,
   holder: {
     firstName: 'Alex',
@@ -98,7 +98,7 @@ const booking = await liteApi.bookRate({
 console.log('Booking confirmed:', booking.bookingId);`;
 
 const CANCEL_NODE = `// Cancel a booking and inspect the refund
-const cancellation = await liteApi.cancelBooking({
+const cancellation = await AlyaTrip API.cancelBooking({
   bookingId: 'bk_12345',
 });
 
@@ -106,7 +106,7 @@ console.log('Status:', cancellation.status);
 console.log('Refund:', cancellation.refundAmount, cancellation.refundCurrency);`;
 
 const CONTENT_NODE = `// Enrich search results with static content
-const hotel = await liteApi.getHotelDetails({ hotelId: 'lp3803c' });
+const hotel = await AlyaTrip API.getHotelDetails({ hotelId: 'lp3803c' });
 
 const card = {
   name: hotel.name,
@@ -120,7 +120,7 @@ const WEBHOOK_NODE = `import express from 'express';
 const app = express();
 app.use(express.json());
 
-app.post('/webhooks/nuitee', (req, res) => {
+app.post('/webhooks/AlyaTrip', (req, res) => {
   const event = req.body;
 
   switch (event.type) {
@@ -211,9 +211,9 @@ const RECIPES: Recipe[] = [
     id: "webhooks",
     icon: Webhook,
     title: "React to booking lifecycle events",
-    desc: "Instead of polling, subscribe to webhooks. Nuitee Connect notifies you when a booking is confirmed, amended or cancelled.",
+    desc: "Instead of polling, subscribe to webhooks. Alya Dev Trip notifies you when a booking is confirmed, amended or cancelled.",
     steps: [
-      "Configure your webhook endpoint in the Nuitee Connect dashboard.",
+      "Configure your webhook endpoint in the Alya Dev Trip dashboard.",
       "Handle booking.prebook, booking.book and booking.cancel events.",
       "Respond with HTTP 200 quickly so the provider does not retry the delivery.",
     ],

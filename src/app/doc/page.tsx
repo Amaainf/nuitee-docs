@@ -8,7 +8,7 @@ import DocContent from "@/components/DocContent";
 export const metadata: Metadata = {
   title: "Documentation",
   description:
-    "The complete Nuitee Connect documentation — guides, API reference, SDKs, GraphQL, whitelabel, MCP and security.",
+    "Documentation Alya Dev Trip × HotelDZ Tech — guides, référence API, SDKs, GraphQL, whitelabel, MCP et sécurité.",
 };
 
 const TILES = [
@@ -36,7 +36,7 @@ const TILES = [
   {
     title: "Payments",
     desc: "Built-in payment paths so you confirm bookings without custom orchestration.",
-    href: "/doc/guides-build-with-nuitee-connect",
+    href: "/doc/guides-build-with-AlyaTrip-connect",
     tone: "bg-nc-800",
     icon: Wallet,
   },
@@ -68,12 +68,11 @@ export default async function DocIndexPage() {
           </span>
 
           <h1 className="mt-5 text-[34px] leading-tight font-bold tracking-tight text-ink-950">
-            Nuitee Connect documentation
+            Documentation Alya Dev Trip
           </h1>
           <p className="mt-3 text-[16px] leading-relaxed text-ink-500">
-            The complete documentation, mirrored from the official source —
-            guides, API reference, SDKs, GraphQL, whitelabel, MCP servers and
-            security, with every illustration and video intact.
+            Guides, référence API, SDKs, GraphQL, whitelabel, MCP et sécurité —
+            packagée pour les agences AlyaTrip × HotelDZ Tech (Constantine).
           </p>
 
           {/* Tiles */}

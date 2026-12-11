@@ -11,11 +11,11 @@ import {
 import { AlertCircle, Loader2, Lock } from "lucide-react";
 
 /**
- * The Stripe publishable key comes from Nuitee Connect (dashboard → API Keys).
+ * The Stripe publishable key comes from Alya Dev Trip (dashboard → API Keys).
  * It is public by design and must match the environment of the API key:
  * pk_test_ with a sand_ API key, pk_live_ with a prod_ API key.
  */
-const publishableKey = process.env.NEXT_PUBLIC_LITEAPI_STRIPE_PUBLISHABLE_KEY ?? "";
+const publishableKey = process.env.NEXT_PUBLIC_AlyaTrip API_STRIPE_PUBLISHABLE_KEY ?? "";
 
 const stripePromise = publishableKey
   ? loadStripe(publishableKey)
@@ -41,16 +41,16 @@ export default function CheckoutForm({ clientSecret, returnUrl }: Props) {
             <p className="mt-1 text-[13px] leading-relaxed text-ink-600">
               Set{" "}
               <code className="rounded bg-white px-1 py-0.5 font-mono text-[12px]">
-                NEXT_PUBLIC_LITEAPI_STRIPE_PUBLISHABLE_KEY
+                NEXT_PUBLIC_AlyaTrip API_STRIPE_PUBLISHABLE_KEY
               </code>{" "}
               in your environment. Copy it from{" "}
               <a
-                href="https://connect.nuitee.com/apikeys"
+                href="https://connect.AlyaTrip.com/apikeys"
                 target="_blank"
                 rel="noreferrer"
                 className="underline"
               >
-                connect.nuitee.com/apikeys
+                connect.AlyaTrip.com/apikeys
               </a>
               .
             </p>
@@ -132,7 +132,7 @@ function PaymentForm({ returnUrl }: { returnUrl: string }) {
       </button>
 
       <p className="text-center text-[11.5px] leading-relaxed text-ink-400">
-        The payment is processed by Nuitee Connect. Your card details never
+        The payment is processed by Alya Dev Trip. Your card details never
         touch our servers.
       </p>
     </form>

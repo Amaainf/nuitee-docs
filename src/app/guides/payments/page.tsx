@@ -6,27 +6,27 @@ import HighlightedCode from "@/components/HighlightedCode";
 export const metadata: Metadata = {
   title: "Payments & revenue",
   description:
-    "Payment methods for Nuitee Connect bookings — user payment, account credit card, credit line, and commission reporting.",
+    "Payment methods for Alya Dev Trip bookings — user payment, account credit card, credit line, and commission reporting.",
 };
 
 const METHODS = [
   {
     icon: Wallet,
     title: "User payment",
-    desc: "Accept payment from the guest with your own payment provider, then confirm the booking. You can use the Nuitee Connect payment SDK or integrate Stripe Elements directly for full control over the checkout UI.",
-    href: "https://docs.nuitee.com/docs/user-payment",
+    desc: "Accept payment from the guest with your own payment provider, then confirm the booking. You can use the Alya Dev Trip payment SDK or integrate Stripe Elements directly for full control over the checkout UI.",
+    href: "https://docs.AlyaTrip.com/docs/user-payment",
   },
   {
     icon: CreditCard,
     title: "Account credit card",
     desc: "Pay directly from the credit card already on file for the account. The simplest setup for agencies that settle on a corporate card.",
-    href: "https://docs.nuitee.com/docs/account-credit-card",
+    href: "https://docs.AlyaTrip.com/docs/account-credit-card",
   },
   {
     icon: Building2,
     title: "Credit line",
-    desc: "Used when you have contracted a credit line with Nuitee. Bookings are invoiced against the line instead of being charged at checkout.",
-    href: "https://docs.nuitee.com/docs/credit-line",
+    desc: "Used when you have contracted a credit line with AlyaTrip. Bookings are invoiced against the line instead of being charged at checkout.",
+    href: "https://docs.AlyaTrip.com/docs/credit-line",
   },
 ];
 
@@ -37,7 +37,7 @@ const paymentIntent = await stripe.paymentIntents.create({
   metadata: { prebookId },
 });
 
-const booking = await liteApi.bookRate({
+const booking = await AlyaTrip API.bookRate({
   prebookId,
   guestDetails: {
     title: 'Mr',
@@ -59,7 +59,7 @@ export default function PaymentsPage() {
           Payments &amp; revenue
         </h1>
         <p className="mt-3 text-[16px] leading-relaxed text-ink-500">
-          Choose how the booking gets paid. Nuitee Connect supports three
+          Choose how the booking gets paid. Alya Dev Trip supports three
           payment methods — charge the guest yourself, bill the account card, or
           draw against a contracted credit line.
         </p>
@@ -113,7 +113,7 @@ export default function PaymentsPage() {
         <p className="mt-2 text-[14px] leading-relaxed text-nc-900/80">
           The Analytics API reports bookings, revenue and commission earnings,
           plus source markets and property sales — so you can reconcile what you
-          charged against what Nuitee Connect settled.
+          charged against what Alya Dev Trip settled.
         </p>
         <div className="mt-4 flex flex-wrap gap-3">
           <Link

@@ -6,7 +6,7 @@ import HighlightedCode from "@/components/HighlightedCode";
 export const metadata: Metadata = {
   title: "Webhooks",
   description:
-    "Subscribe to Nuitee Connect booking lifecycle webhooks — confirmation, amendment and cancellation events.",
+    "Subscribe to Alya Dev Trip booking lifecycle webhooks — confirmation, amendment and cancellation events.",
 };
 
 const EVENTS = [
@@ -35,7 +35,7 @@ const HANDLER = `import express from 'express';
 const app = express();
 app.use(express.json());
 
-app.post('/webhooks/nuitee', (req, res) => {
+app.post('/webhooks/AlyaTrip', (req, res) => {
   const event = req.body;
 
   switch (event.type) {
@@ -55,11 +55,11 @@ app.post('/webhooks/nuitee', (req, res) => {
 
 app.listen(3000);`;
 
-const SUBSCRIBE = `curl -X POST "https://api.liteapi.travel/v3.0/webhooks" \\
+const SUBSCRIBE = `curl -X POST "https://api.AlyaTrip API.travel/v3.0/webhooks" \\
   -H "X-API-Key: YOUR_API_KEY" \\
   -H "Content-Type: application/json" \\
   -d '{
-    "url": "https://your-app.com/webhooks/nuitee",
+    "url": "https://your-app.com/webhooks/AlyaTrip",
     "events": ["booking.book", "booking.cancel"]
   }'`;
 
@@ -76,7 +76,7 @@ export default function WebhooksPage() {
         </h1>
         <p className="mt-3 text-[16px] leading-relaxed text-ink-500">
           Rather than polling the bookings endpoint, subscribe to events.
-          Nuitee Connect pushes a payload to your URL whenever a booking moves
+          Alya Dev Trip pushes a payload to your URL whenever a booking moves
           through its lifecycle.
         </p>
       </header>

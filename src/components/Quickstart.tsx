@@ -2,7 +2,7 @@ import Link from "next/link";
 import { ArrowRight, KeyRound, Search, ShieldCheck, Wallet } from "lucide-react";
 import HighlightedCode from "./HighlightedCode";
 
-const CURL = `curl -X GET "https://api.liteapi.travel/v3.0/data/hotels?countryCode=IT&cityName=Rome" \\
+const CURL = `curl -X GET "https://api.AlyaTrip API.travel/v3.0/data/hotels?countryCode=IT&cityName=Rome" \\
   -H "X-API-Key: YOUR_API_KEY"`;
 
 const STEPS = [
@@ -10,7 +10,7 @@ const STEPS = [
     n: "01",
     icon: KeyRound,
     title: "Get an API key",
-    body: "Sign up on the Nuitee Connect dashboard and copy your sandbox key. Sandbox mirrors production, so you can build and verify before going live.",
+    body: "Sign up on the Alya Dev Trip dashboard and copy your sandbox key. Sandbox mirrors production, so you can build and verify before going live.",
     link: { href: "/docs", label: "Authentication" },
   },
   {

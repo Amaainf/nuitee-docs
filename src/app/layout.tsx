@@ -17,23 +17,24 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Nuitee Connect API — Docs, SDKs & Integration Guides",
-    template: "%s · Nuitee Connect",
+    default: "Alya Dev Trip API — Docs, SDKs & Guides",
+    template: "%s · Alya Dev Trip",
   },
   description:
-    "Documentation, SDKs, and integration guides for building with Nuitee Connect. Query endpoints directly from the docs, download the Postman collection and OpenAPI specifications, and ship hotel, flight and experience bookings.",
+    "Documentation Alya Dev Trip × HotelDZ Tech — hôtels, vols, expériences. Comptes API sandbox & production, Postman, OpenAPI et SDKs.",
   keywords: [
-    "Nuitee Connect",
-    "LiteAPI",
+    "Alya Dev Trip",
+    "AlyaTrip",
+    "HotelDZ Tech",
     "hotel booking API",
     "travel API",
     "OpenAPI",
     "SDK",
   ],
   openGraph: {
-    title: "Nuitee Connect API — Docs, SDKs & Integration Guides",
+    title: "Alya Dev Trip API — Docs, SDKs & Guides",
     description:
-      "Query endpoints directly from the docs. Download the Postman collection, OpenAPI specs and official SDKs.",
+      "Docs développeur AlyaTrip — endpoints, Postman, OpenAPI, partenaires hôtels & GDS aériens.",
     type: "website",
   },
 };

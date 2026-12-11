@@ -5,7 +5,7 @@ import { ArrowRight, Building2, Code2, CreditCard, Webhook } from "lucide-react"
 export const metadata: Metadata = {
   title: "Guides",
   description:
-    "Integration guides for Nuitee Connect — hotel content, code recipes, payments and webhooks.",
+    "Integration guides for Alya Dev Trip — hotel content, code recipes, payments and webhooks.",
 };
 
 const GUIDES = [
@@ -50,7 +50,7 @@ export default function GuidesPage() {
           Integration guides
         </h1>
         <p className="mt-3 text-[16px] leading-relaxed text-ink-500">
-          Step-by-step walkthroughs for the parts of Nuitee Connect that go
+          Step-by-step walkthroughs for the parts of Alya Dev Trip that go
           beyond a single request: enriching results with hotel content, running
           the booking flow, handling payments and reacting to events.
         </p>

@@ -40,7 +40,7 @@ function HeaderFallback() {
           N
         </span>
         <span className="hidden text-[15px] font-semibold tracking-tight text-ink-900 sm:block">
-          Nuitee Connect
+          Alya Dev Trip
         </span>
       </div>
     </header>
