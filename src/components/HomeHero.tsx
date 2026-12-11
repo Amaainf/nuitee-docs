@@ -220,7 +220,7 @@ export default function HomeHero() {
 
           <p className="mt-6 font-mono text-[12px] text-ink-400">
             <span className="text-ink-500">Base URL</span>{" "}
-            https://api.AlyaTrip API.travel/v3.0
+            https://api.alyatrip.com/v3.0
           </p>
         </div>
 

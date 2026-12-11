@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     "Full Alya Dev Trip API reference — search, booking, hotel data, flights, experiences, vouchers, loyalty, analytics and more.",
 };
 
-const AUTH_CURL = `curl -X GET "https://api.AlyaTrip API.travel/v3.0/data/hotels?countryCode=IT&cityName=Rome" \\
+const AUTH_CURL = `curl -X GET "https://api.alyatrip.com/v3.0/data/hotels?countryCode=IT&cityName=Rome" \\
   -H "X-API-Key: YOUR_API_KEY"`;
 
 export default function DocsOverview() {

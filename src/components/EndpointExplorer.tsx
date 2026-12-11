@@ -303,7 +303,7 @@ export default function EndpointExplorer({ endpoint, baseUrl }: ExplorerProps) {
                 Send a request to see the live response.
               </p>
               <p className="mt-1 text-[11.5px] text-ink-400">
-                Requests go directly to api.AlyaTrip API.travel from your browser.
+                Requests go directly to api.alyatrip.com from your browser.
               </p>
             </div>
           )}

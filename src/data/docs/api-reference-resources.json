@@ -3,7 +3,7 @@
  "label": "API Reference: RESOURCES",
  "pages": [
   {
-   "url": "https://docs.AlyaTrip.com/reference/rate-limiting",
+   "url": "https://docs.alyatrip.com/reference/rate-limiting",
    "slug": "reference__rate-limiting",
    "title": "Rate Limiting",
    "bytes": 1386,
@@ -19,7 +19,7 @@
    "order": 222
   },
   {
-   "url": "https://docs.AlyaTrip.com/reference/error-handling",
+   "url": "https://docs.alyatrip.com/reference/error-handling",
    "slug": "reference__error-handling",
    "title": "Error handling",
    "bytes": 1262,
@@ -29,13 +29,13 @@
      "text": "Error handling"
     }
    ],
-   "body": "# Error handling\n\nAlya Dev Trip uses standard HTTP status codes to indicate the success or failure of an API request.\n\nHere are the common status codes and their meanings:\n\n* **200 OK**: The request was successful.\n* **400 Bad Request**: The request was invalid or cannot be served.\n* **401 Unauthorized**: Authentication failed or API key is missing.\n* **403 Forbidden**: You do not have access to the requested resource.\n* **404 Not Found**: The requested resource could not be found.\n* **500 Internal Server Error**: An error occurred on the server.\n\n\n**Example Error Response**:\n\n```json\n{\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Invalid city name.\"\n  }\n}\n```\n\n**Handling Errors in Code:**\n\nHere's an example JavaScript script to handle errors when using our API endpoints.\n\n```\nfetch('https://api.AlyaTrip API.travel/v3.0/data/hotels?city=InvalidCity', {\n    headers: {\n        'X-API-Key': 'YOUR_API_KEY'\n    }\n})\n.then(response => {\n    if (!response.ok) {\n        return response.json().then(error => Promise.reject(error));\n    }\n    return response.json();\n})\n.catch(error => {\n    console.error('Error:', error);\n});\n\n```",
+   "body": "# Error handling\n\nAlya Dev Trip uses standard HTTP status codes to indicate the success or failure of an API request.\n\nHere are the common status codes and their meanings:\n\n* **200 OK**: The request was successful.\n* **400 Bad Request**: The request was invalid or cannot be served.\n* **401 Unauthorized**: Authentication failed or API key is missing.\n* **403 Forbidden**: You do not have access to the requested resource.\n* **404 Not Found**: The requested resource could not be found.\n* **500 Internal Server Error**: An error occurred on the server.\n\n\n**Example Error Response**:\n\n```json\n{\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Invalid city name.\"\n  }\n}\n```\n\n**Handling Errors in Code:**\n\nHere's an example JavaScript script to handle errors when using our API endpoints.\n\n```\nfetch('https://api.alyatrip.com/v3.0/data/hotels?city=InvalidCity', {\n    headers: {\n        'X-API-Key': 'YOUR_API_KEY'\n    }\n})\n.then(response => {\n    if (!response.ok) {\n        return response.json().then(error => Promise.reject(error));\n    }\n    return response.json();\n})\n.catch(error => {\n    console.error('Error:', error);\n});\n\n```",
    "media": [],
    "group": "API Reference: RESOURCES",
    "order": 223
   },
   {
-   "url": "https://docs.AlyaTrip.com/reference/sdks",
+   "url": "https://docs.alyatrip.com/reference/sdks",
    "slug": "reference__sdks",
    "title": "SDKs",
    "bytes": 3903,
@@ -65,13 +65,13 @@
      "text": "Next"
     }
    ],
-   "body": "# SDKs\n\nInstall a Alya Dev Trip SDK, pass your API key, and call search, prebook, and book without hand-rolling every HTTP request.\n\n### What is the Alya Dev Trip SDK?\n\nLanguage bindings that wrap Alya Dev Trip endpoints — request building, response parsing, and basic error handling — so you can call search, prebook, and book from your stack.\n\n\n{{BLOCK:0}}\n\n\n***\n\n### Why use an SDK?\n\n1. **Less boilerplate** — The SDK builds HTTP requests, parses responses, and surfaces errors so you stay on product logic.\n2. **Consistent calls** — Shared helpers keep auth and payload shape aligned across your team.\n3. **Faster first call** — Install, pass an API key, hit rates — no need to memorize every endpoint on day one.\n\n***\n\n### How it works\n\n1. **Install** — Add the package (for example `npm` for Node.js).\n2. **Initialize** — Pass your API key (sandbox first).\n3. **Call methods** — Use SDK helpers for Alya Dev Trip endpoints.\n4. **Handle results** — Work with parsed response objects in your app.\n\n***\n\n### Example: Node.js SDK\n\n[Alya Dev Trip Node.js SDK](https://docs.AlyaTrip API.travel/reference/nodejs-sdk):\n\n```\n// Import the SDK\nconst AlyaTrip API = require('AlyaTrip API-node-sdk')(YOUR_API_KEY);\n\nasync function fetchRates() {\n    try {\n        const result = await AlyaTrip API.getFullRates({\n          checkin: \"2024-12-15\",\n          checkout: \"2024-12-18\",\n          currency: \"USD\",\n          guestNationality: \"US\",\n          hotelIds: [\"lp3803c\", \"lp1f982\", \"lp19b70\", \"lp19e75\"],\n          occupancies: [\n              {\n                  rooms: 1,\n                  adults: 2,\n                  children: [2, 3]\n              }\n          ]\n      \t});  \n      \n      \tconsole.log(result);\n    } catch (error) {\n        console.error('Error fetching rates:', error);\n    }\n}\n\nfetchRates();\n```\n\n`AlyaTrip API.getFullRates` sends the request and returns the parsed rates payload.\n\n### Next\n\nFull reference: [Node.js SDK docs](https://docs.AlyaTrip API.travel/reference/nodejs-sdk). Questions? Use Intercom on this site or Discord.",
+   "body": "# SDKs\n\nInstall a Alya Dev Trip SDK, pass your API key, and call search, prebook, and book without hand-rolling every HTTP request.\n\n### What is the Alya Dev Trip SDK?\n\nLanguage bindings that wrap Alya Dev Trip endpoints — request building, response parsing, and basic error handling — so you can call search, prebook, and book from your stack.\n\n\n{{BLOCK:0}}\n\n\n***\n\n### Why use an SDK?\n\n1. **Less boilerplate** — The SDK builds HTTP requests, parses responses, and surfaces errors so you stay on product logic.\n2. **Consistent calls** — Shared helpers keep auth and payload shape aligned across your team.\n3. **Faster first call** — Install, pass an API key, hit rates — no need to memorize every endpoint on day one.\n\n***\n\n### How it works\n\n1. **Install** — Add the package (for example `npm` for Node.js).\n2. **Initialize** — Pass your API key (sandbox first).\n3. **Call methods** — Use SDK helpers for Alya Dev Trip endpoints.\n4. **Handle results** — Work with parsed response objects in your app.\n\n***\n\n### Example: Node.js SDK\n\n[Alya Dev Trip Node.js SDK](https://docs.alyatrip.com/reference/nodejs-sdk):\n\n```\n// Import the SDK\nconst AlyaTrip API = require('AlyaTrip API-node-sdk')(YOUR_API_KEY);\n\nasync function fetchRates() {\n    try {\n        const result = await AlyaTrip API.getFullRates({\n          checkin: \"2024-12-15\",\n          checkout: \"2024-12-18\",\n          currency: \"USD\",\n          guestNationality: \"US\",\n          hotelIds: [\"lp3803c\", \"lp1f982\", \"lp19b70\", \"lp19e75\"],\n          occupancies: [\n              {\n                  rooms: 1,\n                  adults: 2,\n                  children: [2, 3]\n              }\n          ]\n      \t});  \n      \n      \tconsole.log(result);\n    } catch (error) {\n        console.error('Error fetching rates:', error);\n    }\n}\n\nfetchRates();\n```\n\n`AlyaTrip API.getFullRates` sends the request and returns the parsed rates payload.\n\n### Next\n\nFull reference: [Node.js SDK docs](https://docs.alyatrip.com/reference/nodejs-sdk). Questions? Use Intercom on this site or Discord.",
    "media": [],
    "group": "API Reference: RESOURCES",
    "order": 224
   },
   {
-   "url": "https://docs.AlyaTrip.com/reference/nodejs-sdk",
+   "url": "https://docs.alyatrip.com/reference/nodejs-sdk",
    "slug": "reference__nodejs-sdk",
    "title": "Node.JS",
    "bytes": 2921,
@@ -123,7 +123,7 @@
    "order": 225
   },
   {
-   "url": "https://docs.AlyaTrip.com/reference/python",
+   "url": "https://docs.alyatrip.com/reference/python",
    "slug": "reference__python",
    "title": "Python",
    "bytes": 4926,

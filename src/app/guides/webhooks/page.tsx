@@ -55,7 +55,7 @@ app.post('/webhooks/AlyaTrip', (req, res) => {
 
 app.listen(3000);`;
 
-const SUBSCRIBE = `curl -X POST "https://api.AlyaTrip API.travel/v3.0/webhooks" \\
+const SUBSCRIBE = `curl -X POST "https://api.alyatrip.com/v3.0/webhooks" \\
   -H "X-API-Key: YOUR_API_KEY" \\
   -H "Content-Type: application/json" \\
   -d '{

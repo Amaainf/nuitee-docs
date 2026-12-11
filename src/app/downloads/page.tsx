@@ -36,7 +36,7 @@ const POSTMAN_STEPS = [
   {
     n: "04",
     title: "Send a request",
-    body: "Pick any request, hit Send, and inspect the live response from api.AlyaTrip API.travel.",
+    body: "Pick any request, hit Send, and inspect the live response from api.alyatrip.com.",
   },
 ];
 

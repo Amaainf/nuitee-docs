@@ -2,7 +2,7 @@ import Link from "next/link";
 import { ArrowRight, KeyRound, Search, ShieldCheck, Wallet } from "lucide-react";
 import HighlightedCode from "./HighlightedCode";
 
-const CURL = `curl -X GET "https://api.AlyaTrip API.travel/v3.0/data/hotels?countryCode=IT&cityName=Rome" \\
+const CURL = `curl -X GET "https://api.alyatrip.com/v3.0/data/hotels?countryCode=IT&cityName=Rome" \\
   -H "X-API-Key: YOUR_API_KEY"`;
 
 const STEPS = [
