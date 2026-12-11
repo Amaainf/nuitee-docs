@@ -45,7 +45,7 @@ export default function CheckoutForm({ clientSecret, returnUrl }: Props) {
               </code>{" "}
               in your environment. Copy it from{" "}
               <a
-                href="https://connect.AlyaTrip.com/apikeys"
+                href="https://booking.alyatrip.com/apikeys"
                 target="_blank"
                 rel="noreferrer"
                 className="underline"

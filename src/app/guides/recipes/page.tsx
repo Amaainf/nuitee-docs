@@ -9,11 +9,11 @@ export const metadata: Metadata = {
     "Ready-to-use code snippets and step-by-step guides for common Alya Dev Trip integration use cases.",
 };
 
-const SEARCH_NODE = `const AlyaTrip API = require('AlyaTrip API-node-sdk')(process.env.NUITEE_API_KEY);
+const SEARCH_NODE = `const alyatrip = require('alyatrip-node-sdk')(process.env.NUITEE_API_KEY);
 
 async function main() {
   // 1. Resolve hotels in the destination
-  const hotelsResponse = await AlyaTrip API.getHotels({
+  const hotelsResponse = await alyatrip.getHotels({
     countryCode: 'IT',
     cityName: 'Rome',
     limit: 100,
@@ -23,7 +23,7 @@ async function main() {
   if (!hotels?.length) throw new Error('No hotels found');
 
   // 2. Request live rates for those hotels
-  const ratesResponse = await AlyaTrip API.getFullRates({
+  const ratesResponse = await alyatrip.getFullRates({
     hotelIds: hotels.map((h) => h.id),
     checkin: '2026-04-15',
     checkout: '2026-04-18',
@@ -38,10 +38,10 @@ async function main() {
 
 main().catch(console.error);`;
 
-const SEARCH_PYTHON = `from AlyaTrip API import AlyaTrip API
+const SEARCH_PYTHON = `from alyatrip import alyatrip
 from datetime import datetime, timedelta
 
-api = AlyaTrip API(api_key)
+api = alyatrip(api_key)
 
 # 1. Fetch a list of hotels in the destination
 hotels_response = api.get_hotels(
@@ -69,14 +69,14 @@ rates_response = api.get_full_rates({
 print(rates_response)`;
 
 const BOOK_NODE = `// Step 1 — PREBOOK: validate the offer and get a prebookId
-const prebook = await AlyaTrip API.prebookRate({
+const prebook = await alyatrip.prebookRate({
   offerId: 'offer_8fj2k9',
   usePaymentSdk: true,
 });
 const prebookId = prebook.prebookId;
 
 // Step 2 — BOOK: confirm the reservation
-const booking = await AlyaTrip API.bookRate({
+const booking = await alyatrip.bookRate({
   prebookId,
   holder: {
     firstName: 'Alex',
@@ -98,7 +98,7 @@ const booking = await AlyaTrip API.bookRate({
 console.log('Booking confirmed:', booking.bookingId);`;
 
 const CANCEL_NODE = `// Cancel a booking and inspect the refund
-const cancellation = await AlyaTrip API.cancelBooking({
+const cancellation = await alyatrip.cancelBooking({
   bookingId: 'bk_12345',
 });
 
@@ -106,7 +106,7 @@ console.log('Status:', cancellation.status);
 console.log('Refund:', cancellation.refundAmount, cancellation.refundCurrency);`;
 
 const CONTENT_NODE = `// Enrich search results with static content
-const hotel = await AlyaTrip API.getHotelDetails({ hotelId: 'lp3803c' });
+const hotel = await alyatrip.getHotelDetails({ hotelId: 'lp3803c' });
 
 const card = {
   name: hotel.name,

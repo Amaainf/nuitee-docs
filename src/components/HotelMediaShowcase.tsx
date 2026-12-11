@@ -55,7 +55,7 @@ const REAL_IMAGES: HotelImage[] = [
   },
 ];
 
-const REAL_VIDEO = "https://static.AlyaTrip.cloud/videos/lpf82e2.mp4";
+const REAL_VIDEO = "https://static.alyatrip.com/videos/lpf82e2.mp4";
 
 type Tab = "photos" | "video";
 

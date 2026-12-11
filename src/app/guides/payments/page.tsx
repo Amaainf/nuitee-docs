@@ -14,19 +14,19 @@ const METHODS = [
     icon: Wallet,
     title: "User payment",
     desc: "Accept payment from the guest with your own payment provider, then confirm the booking. You can use the Alya Dev Trip payment SDK or integrate Stripe Elements directly for full control over the checkout UI.",
-    href: "https://docs.AlyaTrip.com/docs/user-payment",
+    href: "https://docs.alyatrip.com/docs/user-payment",
   },
   {
     icon: CreditCard,
     title: "Account credit card",
     desc: "Pay directly from the credit card already on file for the account. The simplest setup for agencies that settle on a corporate card.",
-    href: "https://docs.AlyaTrip.com/docs/account-credit-card",
+    href: "https://docs.alyatrip.com/docs/account-credit-card",
   },
   {
     icon: Building2,
     title: "Credit line",
     desc: "Used when you have contracted a credit line with AlyaTrip. Bookings are invoiced against the line instead of being charged at checkout.",
-    href: "https://docs.AlyaTrip.com/docs/credit-line",
+    href: "https://docs.alyatrip.com/docs/credit-line",
   },
 ];
 
@@ -37,7 +37,7 @@ const paymentIntent = await stripe.paymentIntents.create({
   metadata: { prebookId },
 });
 
-const booking = await AlyaTrip API.bookRate({
+const booking = await alyatrip.bookRate({
   prebookId,
   guestDetails: {
     title: 'Mr',

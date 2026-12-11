@@ -16,10 +16,10 @@ import { endpoints, groups } from "@/lib/catalog";
 import MethodBadge from "./MethodBadge";
 
 const SDK_LANGS = [
-  { name: "Node.js", pkg: "AlyaTrip API-node-sdk", href: "/sdks" },
-  { name: "Python", pkg: "AlyaTrip API-sdk", href: "/sdks" },
-  { name: "Go", pkg: "AlyaTrip API-go-sdk", href: "/sdks" },
-  { name: "Java", pkg: "AlyaTrip API-java-sdk", href: "/sdks" },
+  { name: "Node.js", pkg: "alyatrip-node-sdk", href: "/sdks" },
+  { name: "Python", pkg: "alyatrip-sdk", href: "/sdks" },
+  { name: "Go", pkg: "alyatrip-go-sdk", href: "/sdks" },
+  { name: "Java", pkg: "alyatrip-java-sdk", href: "/sdks" },
 ];
 
 const CODE_RECIPES = [
@@ -336,7 +336,7 @@ export default function HomeSections() {
                 icon: LifeBuoy,
                 title: "Support",
                 desc: "Dashboard, docs and community help.",
-                href: "https://docs.AlyaTrip.com",
+                href: "https://docs.alyatrip.com",
                 external: true,
               },
             ].map((item) => {
